@@ -221,3 +221,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# API credentials
+.env
+.env.*
+!.env.example
+
+# Quarto generated files
+.quarto/
+_site/
+_freeze/
+
+# Project data
+data/raw-data/
+data/processed-data/
+data/raw/
+data/clean/
+data/features/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+/.quarto/
+**/*.quarto_ipynb

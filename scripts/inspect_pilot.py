@@ -1,3 +1,5 @@
+from itertools import combinations
+from collections import defaultdict, Counter
 import json
 import pandas as pd
 from pathlib import Path
@@ -118,3 +120,88 @@ has_history = df["counts_by_year"].map(
 print("\n===== CITATION HISTORY =====")
 print("Papers with citation history:", has_history.sum())
 print("Coverage (%):", round(has_history.mean() * 100, 2))
+
+# 10. Check empty citation history
+print("\n===== CITATION HISTORY VALIDATION =====")
+
+zero_citations = df["cited_by_count"] == 0
+
+print(pd.crosstab(
+    zero_citations,
+    has_history,
+    rownames=["Zero citations"],
+    colnames=["Has citation history"]
+))
+
+# 11. Test proposed filtering criteria
+allowed_types = [
+    "article",
+    "conference-paper",
+    "preprint",
+    "review"
+]
+
+eligible = df[
+    df["type"].isin(allowed_types)
+    & (df["language"] == "en")
+].copy()
+
+print("\n===== ELIGIBLE SAMPLE =====")
+print("Eligible papers:", len(eligible))
+
+print("Retention rate:",
+      round(len(eligible) / len(df) * 100, 2))
+
+print("Abstract coverage:",
+      round(eligible["has_abstract"].mean() * 100, 2))
+
+print("\nEligible papers by year:")
+print(eligible["publication_year"]
+      .value_counts().sort_index())
+
+# 12. Bibliographic coupling
+
+reference_index = defaultdict(set)
+
+for paper in papers:
+    for ref in paper.get("referenced_works") or []:
+        reference_index[ref].add(paper["id"])
+
+coupling_edges = Counter()
+
+for citing_papers in reference_index.values():
+    for pair in combinations(sorted(citing_papers), 2):
+        coupling_edges[pair] += 1
+
+print("\n===== BIBLIOGRAPHIC COUPLING =====")
+
+for threshold in [1, 2, 3, 5]:
+    selected_edges = [
+        pair for pair, weight in coupling_edges.items()
+        if weight >= threshold
+    ]
+
+    nodes = {
+        node for pair in selected_edges
+        for node in pair
+    }
+
+    print(
+        f"Shared references >= {threshold}: "
+        f"{len(selected_edges)} edges, "
+        f"{len(nodes)} connected nodes"
+    )
+
+# 13. Inspect citation history years
+history_years = [
+    item["year"]
+    for paper in papers
+    for item in (paper.get("counts_by_year") or [])
+    if "year" in item
+]
+
+print("\n===== CITATION HISTORY TIME RANGE =====")
+
+if history_years:
+    print("Earliest year:", min(history_years))
+    print("Latest year:", max(history_years))

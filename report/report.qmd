@@ -1,74 +1,644 @@
-# Final Report
+---
+title: "Mapping the Evolution of Artificial Intelligence Research"
+subtitle: "Research Trends, Knowledge Structures, and Scientific Impact"
+toc: true
+toc-depth: 2
+number-sections: false
+---
 
-**Audio instructions:** 
+## Executive Summary
 
-If you want, you can listen to the instructions:
+Artificial intelligence research has experienced substantial
+thematic changes in recent years. As the field continues
+to develop, understanding where research attention is
+directed, how scientific knowledge is organized, and what
+drives scholarly influence has become increasingly important.
 
-<audio controls><source src="../audio/report-page.mp3" type="audio/mpeg"></audio>
+This study examines 20,000 AI publications from OpenAlex
+between 2018 and 2025. By combining publication statistics,
+text-based analysis, citation relationships, and predictive
+modeling, we investigate the changing landscape of artificial
+intelligence research.
 
-<sup> **Source**: Text-to-speech conversion done with Amazon Polly on AWS </sup>
+Four major findings emerge from our analysis:
 
-`Note`: These audio instructions should not be included in your final submission or repository, once you are done wiht them, please delete the files and remove them from the website. 
+- **AI research is undergoing a thematic transformation.**
+  Generative AI, federated learning, and AI governance
+  have gained prominence within the sampled literature.
 
+- **Scientific attention is highly concentrated.**
+  The most-cited 1% of publications account for approximately
+  42% of all recorded citations.
 
-This report is designed for a **non-technical audience** (e.g., the general public, executives, marketing teams, or clients), focusing on **high-level insights**, **actionable results**, and **visualizations** to convey the impact without requiring technical knowledge. The goal is to highlight how a model affects business strategy or revenue without diving into complex methods.
+- **Different approaches reveal complementary research
+  structures.** Traditional text analysis and contextual
+  language representations identify many shared research
+  themes, while also revealing different patterns of
+  thematic organization.
 
-## Guidelines for Creating a Good Narrative
+- **Understanding research themes does not necessarily
+  translate into better impact prediction.** Adding
+  contextual semantic information does not consistently
+  improve predictions of future citation impact.
 
-- **Clear Purpose**: Define the core message or objective early on.
-- **Know Your Audience**: Adjust language, tone, and detail based on the audience’s understanding.
-- **Strong Opening**: Start with a hook that sets context and stakes.
-- **Logical Flow**: Structure with a clear beginning, middle, and end.
-- **Key Insights**: Highlight the most important points; avoid unnecessary details or jargon.
-- **Data Support**: Use data to enhance the narrative without overwhelming.
-- **Visuals**: Incorporate charts to simplify ideas and engage the audience.
-- **Actionable Takeaways**: Conclude with recommendations or next steps.
-- **Authenticity**: Use storytelling to make the content engaging and relatable.
-- **Revise**: Edit for clarity and impact, removing unnecessary content.
-  
-## Report Content
+These findings highlight the importance of combining
+multiple analytical perspectives when evaluating scientific
+development and research influence.
 
-These are just examples, you can use any structure that is suitable for your project.
+## 1. Introduction and Research Objectives
 
-### Case-1: Academic-Oriented Projects
+Artificial intelligence is transforming how scientific
+research is conducted and how technological innovation
+develops across industries.
 
-- **Introduction**: Provide an accessible overview and explain the motivation and importance of the research.
-   *Example*: "This study explores how climate change affects local ecosystems, vital for wildlife conservation."
-- **Objective**: Clearly define the research goal and relate it to real-world challenges.
-   *Example*: "We aim to analyze the effects of air pollution on public health in urban areas."
-- **Key Findings**: Present insights without technical terms, focusing on the impact.
-   *Example*: "Air pollution increases the risk of respiratory diseases by 20%."
-- **Methodology Overview**: Briefly explain relevant methods.
-   *Example*: "We analyzed air quality data from 50 cities and surveyed 10,000 residents."
-- **Visualizations**: Use simple graphs and infographics to convey findings.
-   *Example*: A map showing pollution levels and a bar chart of health risks.
-- **Societal Implications**: Highlight the broader impact.
-   *Example*: "This study highlights the need for better air quality policies."
-- **Call to Action**: Offer recommendations based on findings.
-   *Example*: "We recommend city planners invest in green spaces."
-- **Conclusion**: Recap the main findings and societal impact.
-   *Example*: "Understanding pollution's health impacts will help create healthier cities."
+However, the increasing complexity of AI research creates
+challenges for researchers, academic institutions, funding
+organizations, and policymakers. Identifying emerging
+research directions requires more than simply counting
+publications, while evaluating scientific influence requires
+more than examining citation totals.
 
-### Case-2: Business-Oriented Projects
+This project addresses three interconnected questions:
 
-- **Executive Summary**: Summarize key findings and their relevance to business goals.
-   *Example*: "This report predicts customer churn and offers strategies to reduce churn by 15%."
-- **Objective**: Define the problem or question addressed.
-   *Example*: "This project aims to identify the drivers of customer churn."
-- **Key Insights**: Present the most important, actionable insights.
-   *Example*: "Customers who interact with support twice within 30 days are 25% less likely to churn."
-- **Visualizations**: Use clear graphs to convey key insights.
-   *Example*: A bar chart showing churn likelihood based on engagement.
-- **Business Implications**: Explain how findings impact business outcomes and offer specific recommendations.
-   *Example*: "Focus retention efforts on low-engagement customers."
-- **Recommendations**: Provide clear, actionable steps with projections.
-   *Example*: "Implement an automated retention campaign, reducing churn by 10%."
-- **Conclusion**: Summarize findings and suggest next steps.
-   *Example*: "Addressing churn drivers can reduce loss and improve profitability."
-- **Appendix** (Optional): Additional charts or explanations for further insights.
+- How has the AI research landscape changed over time?
+- How is scientific knowledge organized across research
+  themes and citation relationships?
+- How effectively can future scientific impact be predicted?
 
-## Final Tips
+Our objective is to provide an accessible, data-driven
+understanding of AI research evolution and examine the
+opportunities and limitations of computational approaches
+to research evaluation.
 
-- **Simplicity**: Avoid jargon; focus on business-relevant insights.
-- **Visual Focus**: Prioritize charts and graphs over dense text.
-- **Emphasize Impact**: Always link data insights to business outcomes.
+## 2. Data at a Glance
+
+The study uses publication data collected from OpenAlex,
+an open scholarly information platform.
+
+::: {.columns}
+
+::: {.column width="50%"}
+
+### 20,000
+
+AI research publications
+
+### 2018–2025
+
+Eight publication years
+
+:::
+
+::: {.column width="50%"}
+
+### 15,714
+
+Publications with usable text for semantic analysis
+
+### 549,928
+
+Recorded citation relationships, including references
+to publications outside the sampled dataset
+
+:::
+
+:::
+
+The dataset includes research articles, conference papers,
+preprints, and reviews, with 2,500 publications sampled
+from each publication year.
+
+This balanced sampling design allows us to compare changes
+in research composition without allowing larger publication
+cohorts to dominate the analysis.
+
+However, the fixed annual sample size means that changes
+in research proportions should not be interpreted directly
+as changes in absolute publication volume.
+
+Our analysis combines exploratory statistics, text-based
+theme discovery, citation network analysis, and predictive
+modeling.
+
+Detailed methods and analytical procedures are available
+in the Technical Details section of this website.
+
+## 3. The Changing Landscape of AI Research
+
+### A Shift Toward Emerging Technologies
+
+The development of artificial intelligence is reflected
+not only in technological innovation but also in the
+changing distribution of research attention.
+
+Our analysis identifies substantial changes in the
+relative prevalence of research themes between the early
+period (2018–2020) and the later period (2023–2025).
+
+One of the most prominent changes is the emergence of
+large language models and generative AI.
+
+Using a traditional text-based representation, the share
+of publications assigned to the Large Language Models
+and Generative AI theme increased from approximately
+0.48% to 11.15%.
+
+This represents an increase of approximately 10.67
+percentage points within the analyzed text corpus.
+
+Other emerging themes include federated learning,
+privacy-aware distributed learning, and AI ethics
+and governance.
+
+These developments suggest that AI research is expanding
+beyond improvements in model performance to address
+questions involving scalability, responsible development,
+data privacy, and societal consequences.
+
+### Changing Research Priorities
+
+At the same time, several established research themes,
+including semantic web technologies, traditional
+optimization, and clustering methods, account for
+smaller proportions of the later research sample.
+
+A declining relative share does not necessarily mean
+that these research areas are disappearing or producing
+fewer publications in absolute terms. Instead, it
+indicates that their prominence within the sampled
+research landscape has changed relative to other themes.
+
+For research institutions, these patterns provide useful
+signals about emerging areas of interest while emphasizing
+the continued importance of established methodological
+foundations.
+
+## 4. Scientific Attention Is Highly Unequal
+
+### A Small Number of Publications Receive Most Citations
+
+Scientific influence is distributed unevenly across
+AI publications.
+
+Although the average publication received approximately
+32 citations, the median publication received only
+five citations.
+
+This substantial difference indicates that the overall
+average is strongly influenced by a relatively small
+number of highly cited publications.
+
+![The concentration of citation attention across AI publications.](figures/citation_concentration.png){width=85% fig-align="center"}
+
+The concentration of citations is particularly striking:
+
+| Publication Group | Share of Total Citations |
+|:------------------|-------------------------:|
+| Most-cited 1% | 42.19% |
+| Most-cited 10% | 75.64% |
+| Least-cited 50% | 2.39% |
+
+The citation distribution has a Gini coefficient of
+approximately 0.841, indicating substantial inequality
+in recorded scholarly attention.
+
+These findings demonstrate why average citation counts
+alone can provide a misleading representation of
+typical scientific impact.
+
+Citation-based research evaluation should consider
+publication age, research field, and the broader
+distribution of scholarly attention.
+
+### Publication Type Matters
+
+Older publications generally have more opportunities
+to accumulate citations than recently published work.
+
+To improve comparability, we examine citations received
+during the first two complete calendar years following
+publication.
+
+This analysis includes 14,997 publications published
+between 2018 and 2023.
+
+![Median citation outcomes by publication type during the first two complete calendar years after publication.](figures/citations_by_publication_type.png){width=85% fig-align="center"}
+
+Review articles receive substantially higher median
+citation counts than other publication types in the
+analyzed sample.
+
+The median review receives 20.5 citations, compared
+with three citations for research articles and two
+citations for conference papers and preprints.
+
+Reviews often synthesize existing research and may
+therefore serve as useful reference points for a broad
+scientific audience.
+
+However, reviews represent less than 1% of the analyzed
+sample. Differences in citation outcomes should therefore
+be interpreted cautiously and should not be treated as
+evidence that publication type directly causes higher
+scientific impact.
+
+### Research Collaboration and Scientific Impact
+
+Our exploratory analysis also identifies positive
+associations between research collaboration and
+citation impact.
+
+Publications involving broader collaboration may
+benefit from access to diverse expertise, institutional
+resources, and wider scientific networks.
+
+Nevertheless, these relationships are observational.
+Factors such as research topic, publication venue,
+research funding, and institutional reputation may
+also contribute to differences in citation outcomes.
+
+## 5. Mapping the Semantic Landscape of AI
+
+### Discovering Research Themes Beyond Keywords
+
+Traditional research classifications provide useful
+categories, but scientific publications frequently
+combine ideas from multiple research areas.
+
+To explore the underlying structure of AI research,
+we analyze the titles and abstracts of 15,714 publications
+using two complementary approaches.
+
+The first approach identifies patterns of words that
+frequently appear together across publications.
+
+The second uses contextual language representations
+to capture broader similarities in meaning.
+
+Both approaches organize the publications into 25
+research themes, covering areas such as reinforcement
+learning, natural language processing, medical imaging,
+federated learning, and AI ethics.
+
+![A contextual semantic map of AI research publications. Each point represents a publication, and colors indicate assigned research themes.](figures/sbert_umap_themes.png){width=100% fig-align="center"}
+
+The semantic map illustrates how AI research is
+organized into both specialized and overlapping
+research areas.
+
+Some themes, such as medical imaging and target tracking,
+form relatively distinct regions. Other areas, including
+language models, natural language processing, and
+conversational AI, exhibit greater overlap.
+
+These patterns reflect the interconnected nature of
+modern AI research, where publications may share
+methodological foundations while addressing different
+research problems.
+
+The map is a simplified visualization of complex textual
+relationships and should not be interpreted as an exact
+measurement of intellectual distance.
+
+### Emerging and Declining Research Themes
+
+The contextual semantic analysis identifies several
+important changes in research composition.
+
+![Changes in the relative prevalence of research themes between 2018–2020 and 2023–2025.](figures/sbert_theme_evolution.png){width=100% fig-align="center"}
+
+Among the themes experiencing the largest increases
+in relative prevalence are:
+
+| Research Theme | Change in Share |
+|:---------------|----------------:|
+| Federated and Distributed Learning | +3.58 pp |
+| AI Ethics, Governance and Societal Impacts | +3.34 pp |
+| Language Models and Text Generation | +2.47 pp |
+| Conversational AI and Dialogue Systems | +1.79 pp |
+| Adversarial Machine Learning and Robustness | +1.68 pp |
+| Medical Imaging and Cancer Diagnosis | +1.67 pp |
+
+*pp = percentage points.*
+
+Several of these trends are also observed in the
+traditional text-based analysis.
+
+The agreement between different analytical approaches
+provides additional support for the interpretation
+that these research areas have gained prominence
+within the sampled literature.
+
+However, both approaches analyze the same underlying
+corpus and should not be treated as independent
+replications.
+
+### Research Diversity and Concentration
+
+Research evolution involves not only the emergence of
+individual topics but also changes in the overall
+distribution of research attention.
+
+![Annual changes in the relative prevalence of contextual research themes.](figures/sbert_temporal_heatmap.png){width=100% fig-align="center"}
+
+The traditional text-based analysis indicates that
+research themes became more evenly distributed around
+2022, followed by increasing concentration in later
+years.
+
+The combined share of the three largest themes increased
+from approximately 20.6% in 2022 to 31.7% in 2025.
+
+This suggests that recent developments may be associated
+with greater concentration of research attention around
+a smaller number of prominent themes.
+
+The finding does not imply that AI research has become
+less innovative. Rather, it highlights changes in how
+research activity is distributed across the identified
+thematic landscape.
+
+### Do Different Methods Tell the Same Story?
+
+Although the two text-based approaches identify many
+similar research areas, they do not organize every
+publication in the same way.
+
+Specialized themes such as federated learning, medical
+imaging, and target tracking show relatively strong
+agreement across the two approaches.
+
+Broader and more interdisciplinary themes exhibit
+greater differences.
+
+We also compare the discovered research themes with
+the existing topic classifications provided by OpenAlex.
+
+![Comparison of agreement between discovered research themes and OpenAlex topic classifications.](figures/external_topic_validation.png){width=85% fig-align="center"}
+
+The contextual representation demonstrates stronger
+agreement with the OpenAlex classifications.
+
+However, the traditional text-based approach produces
+more stable clustering results across repeated runs.
+
+Neither method is universally superior. Instead, the
+results demonstrate the value of using complementary
+representations when investigating complex scientific
+literature.
+
+## 6. Intellectual Connections in AI Research
+
+<!--
+Add the verified citation network findings here.
+
+Suggested content:
+- Network size and connectivity
+- Important publications or research communities
+- Citation network visualization
+- Relationship between citation structure and semantic themes
+- Limitations associated with sampled citation networks
+-->
+
+## 7. Can We Predict Future Scientific Impact?
+
+### Predicting High-Impact Publications
+
+Understanding the structure of scientific research
+raises an important practical question:
+
+Can information about a publication help predict
+its future citation impact?
+
+We evaluate this question using publications from
+2018–2020 to develop predictive models and publications
+from 2023 to evaluate their performance.
+
+The analysis compares two types of information:
+
+- Publication characteristics, including authorship,
+  collaboration, publication type, and reference counts.
+
+- Publication characteristics combined with contextual
+  information extracted from titles and abstracts.
+
+The comparison uses the same set of 5,529 training
+publications and 2,036 evaluation publications.
+
+A high-impact publication is defined as receiving
+at least eight citations during the first two complete
+calendar years after publication. This threshold is
+determined from the training data.
+
+### Does Semantic Information Improve Prediction?
+
+![Comparison of high-impact publication prediction using metadata alone and metadata combined with contextual semantic information.](figures/predictive_performance.png){width=95% fig-align="center"}
+
+The results reveal an important trade-off.
+
+Models using publication characteristics alone are
+more effective at ranking publications according to
+their likelihood of achieving high citation impact.
+
+Adding semantic information allows the model to
+identify a larger proportion of high-impact publications,
+but it also increases the number of publications
+incorrectly classified as high-impact.
+
+| Evaluation Measure | Metadata | Metadata + Semantics |
+|:-------------------|---------:|---------------------:|
+| Accuracy | 75.64% | 71.37% |
+| Precision | 66.23% | 54.27% |
+| Recall | 46.66% | 59.25% |
+| F1 Score | 0.5474 | 0.5665 |
+| ROC-AUC | 0.7680 | 0.7551 |
+| Average Precision | 0.6163 | 0.5871 |
+
+The model incorporating semantic information correctly
+identifies 381 high-impact publications, compared with
+300 identified by the metadata-only model at the
+selected classification threshold.
+
+However, its overall ranking performance is weaker.
+
+These findings demonstrate that the preferred model
+depends on the intended application and the relative
+costs of overlooking influential research versus
+incorrectly identifying publications as high-impact.
+
+### Predicting Exact Citation Counts Is More Difficult
+
+Predicting the precise number of future citations
+proves substantially more challenging.
+
+A small number of exceptionally influential publications
+create large differences between typical and extreme
+citation outcomes.
+
+Initial regression models also produce unrealistic
+predictions for some publications with unusually large
+reference counts.
+
+A subsequent sensitivity analysis reduces these extreme
+predictions, but the resulting models still explain
+very little of the variation in citation counts in
+the later evaluation cohort.
+
+Adding semantic information does not produce consistent
+improvements across evaluation measures.
+
+Because this sensitivity analysis was conducted after
+examining the evaluation results, it should be interpreted
+as an exploratory robustness check rather than an
+independent confirmation of predictive performance.
+
+### Understanding Is Not the Same as Predicting
+
+One of the most important findings of this project is
+the distinction between understanding research themes
+and predicting scientific impact.
+
+Contextual semantic representations are useful for
+organizing scientific literature and identifying
+relationships between research areas.
+
+However, their value for discovering research structure
+does not automatically translate into improved predictions
+of future citation outcomes.
+
+Scientific impact is influenced by many factors beyond
+the textual content of a publication, including scientific
+timing, dissemination, research networks, institutional
+resources, and unexpected technological developments.
+
+## 8. Implications and Recommendations
+
+### For Researchers
+
+Semantic analysis can support literature discovery by
+identifying related publications and emerging research
+areas beyond conventional keyword searches.
+
+Researchers should consider combining multiple text
+representations and existing topic classifications
+when exploring interdisciplinary literature.
+
+### For Universities and Research Institutions
+
+Changes in research theme prevalence can provide useful
+signals for strategic planning, interdisciplinary
+collaboration, and research investment.
+
+However, institutions should avoid treating topic
+popularity as a direct measure of scientific quality
+or long-term research value.
+
+Established research areas may remain essential even
+when their relative prominence declines.
+
+### For Funding Organizations and Policymakers
+
+The concentration of citations demonstrates the
+limitations of relying exclusively on citation-based
+indicators when evaluating scientific contributions.
+
+Research evaluation should incorporate multiple
+measures, including originality, methodological quality,
+societal relevance, and long-term scientific potential.
+
+### For Developers of Research Analytics Tools
+
+Predictive models should be designed around specific
+decision-making objectives rather than assuming that
+more complex features necessarily produce better
+outcomes.
+
+For example, a system intended to discover potentially
+influential research may prioritize identifying more
+candidate publications, while a system with limited
+review resources may prioritize precision.
+
+Such models should support human judgment rather
+than replace it.
+
+## 9. Limitations
+
+Several limitations should be considered when
+interpreting the findings.
+
+**Sampling and coverage.** The dataset contains a fixed
+number of publications from each year and is restricted
+to English-language publications within the selected
+OpenAlex research domain. It does not represent the
+entire global AI research literature.
+
+**Missing textual information.** Approximately one-fifth
+of the original publications lack abstracts. The semantic
+analysis therefore represents a subset of the original
+dataset, and publications with usable text may differ
+systematically from excluded publications.
+
+**Citation measurement.** Citation counts measure
+recorded scholarly attention rather than scientific
+quality or societal impact. Missing annual citation
+records are treated as zero where appropriate, subject
+to data-quality checks.
+
+**Semantic interpretation.** Research themes are
+algorithmically generated and subsequently labeled
+through interpretation. Alternative representations,
+clustering choices, and topic definitions may produce
+different results.
+
+**Predictive evaluation.** The prediction analysis uses
+a chronological split, but publication metadata are
+obtained from a later database snapshot. Some information
+may have been updated after publication, and the
+pretrained language representation was developed after
+some of the historical publications.
+
+Consequently, the results represent a retrospective
+predictive evaluation rather than a fully prospective
+forecasting system.
+
+**Model uncertainty.** The predictive comparison uses
+a limited set of model configurations and does not
+establish whether observed performance differences
+are statistically significant.
+
+## 10. Conclusion
+
+Artificial intelligence research is characterized by
+rapid thematic transformation, interconnected knowledge
+structures, and highly unequal distributions of
+scientific attention.
+
+Our findings demonstrate that emerging areas such as
+generative AI, federated learning, and AI governance
+have gained prominence within the analyzed literature.
+
+Traditional and contextual text representations reveal
+complementary perspectives on the organization and
+evolution of scientific knowledge.
+
+However, the ability to identify meaningful research
+themes does not necessarily translate into improved
+prediction of future citation impact.
+
+Together, these findings highlight the importance of
+combining descriptive, semantic, structural, and
+predictive perspectives when studying scientific
+development.
+
+Rather than relying on a single model or indicator,
+researchers and decision-makers should adopt
+multidimensional approaches to understanding and
+evaluating the evolving landscape of artificial
+intelligence.
+
+---
+
+*For detailed data collection procedures, analytical
+methods, model specifications, and validation results,
+please explore the Technical Details section of this
+website.*

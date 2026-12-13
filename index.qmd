@@ -1,83 +1,215 @@
 ---
-title: "Landing page"
+title: "Mapping the Evolution of Artificial Intelligence"
+subtitle: "Semantic Representations, Citation Networks, and Predictive Modeling"
+toc: true
+toc-depth: 3
+number-sections: false
 ---
 
-**Audio instructions:**
+**Georgetown University | Data Science & Analytics | DSAN 5000 | Fall 2026**
 
-If you want, you can listen to the instructions:
+## Introduction
 
-<audio controls><source src="audio/landing-page-instructions.mp3" type="audio/mpeg"></audio>
+Artificial intelligence (AI) has undergone a remarkable transformation over the past decade. From traditional machine learning and mathematical optimization to large language models and generative AI, the field continues to expand in both its technological capabilities and research applications.
 
-<sup> **Source**: Text-to-speech conversion done with Amazon Polly on AWS </sup>
+As scientific publications accumulate, understanding the development of AI research becomes increasingly challenging. Conventional publication statistics provide valuable information about research activity, but they offer only a partial understanding of how research themes emerge, how scientific knowledge is interconnected, and why certain publications receive substantially more attention than others.
 
-`Note`: These audio instructions should not be included in your final submission or repository, once you are done wiht them, please delete the files and remove them from the website. 
+This project investigates the evolution of artificial intelligence research through a dataset of 20,000 publications collected from OpenAlex between 2018 and 2025. By integrating bibliometric analysis, natural language processing, citation network analysis, and predictive modeling, we examine AI research from descriptive, semantic, structural, and predictive perspectives.
 
-## Getting Started
+Our goal is to develop a comprehensive understanding of how AI research has evolved, how its knowledge is organized, and how predictable its future scientific impact is.
 
-To begin the project, first read the instruction document ([click here](instructions/overview.qmd)). This document is also accessible from the navigation bar.
+## Research Motivation
 
-Once you’ve completed that, you can proceed with the instructions found throughout the website.
+The rapid development of artificial intelligence creates both opportunities and challenges for the scientific community. Researchers must navigate an increasingly extensive body of literature, academic institutions need to identify emerging areas of innovation, and policymakers and funding organizations must understand how scientific attention is distributed across research domains.
 
-## What to Include on This Page
+Understanding the evolution of AI research is therefore important for several reasons:
 
-This is the landing page for your project. Content from this page can be reused in sections of your final report.
+- **Identifying emerging research directions:** Tracking changes in research themes can help researchers and institutions recognize developing areas of scientific interest.
 
-### Create an "About You" Page  
+- **Understanding knowledge organization:** Semantic representations and citation relationships provide complementary perspectives on how scientific knowledge is structured.
 
-- Develop your "About You" page. You can reuse content from previous assignments.
-- You can include the content here or on a separate page.
-   - It’s recommended to create one "About You" page for all DSAN projects, with links to your various class projects.
+- **Examining scientific inequality:** Citation distributions reveal how scholarly attention is concentrated across publications and research areas.
 
-### Create a Landing Page for Your Project  
+- **Evaluating research impact:** Predictive modeling provides an opportunity to investigate the extent to which publication characteristics and textual information can anticipate future citation outcomes.
 
-- Summarize your topic, its significance, related work, and the questions you plan to explore.
-- Draft an introduction with at least **5 research questions**. These may evolve as your project progresses, since data science is an iterative process.
-- Include your data science questions on this page.
+By combining these perspectives, this project aims to provide a data-driven understanding of the changing AI research landscape and contribute to more informed research evaluation and decision-making.
 
-### Literature review
+## Project at a Glance
 
-Once you decide on a topic, you should `ALWAYS START WITH A LITERATURE REVIEW`, this is particularly important for academic projects.
+| Dataset Characteristic | Description |
+|:-----------------------|:------------|
+| Data Source | OpenAlex |
+| Research Period | 2018–2025 |
+| Total Publications | 20,000 |
+| Publications per Year | 2,500 |
+| Semantic Analysis Corpus | 15,714 publications |
+| Recorded Citation Edges | 549,928 |
+| Publication Types | Articles, conference papers, preprints, and reviews |
+| Research Domain | Artificial Intelligence |
 
-The literature review is the most important part of most projects. 
+The balanced annual sampling design supports comparisons of research composition across publication years. Changes in absolute publication volume are examined separately using population-level publication counts.
 
-It allows you to; 
+## Research Questions
 
-* 1. Determine what is already known and what has already been tried, so that you `don't re-invent the wheel`.
-* 2. It makes you more of a subject matter expert, allowing you to `ask the right questions`, `target impactful projects`, and `communicate with other professionals`.
+### Research Evolution and Scientific Impact
 
-> Doing a project that you think will change the world, only to find at the end that a very similar version of your project was already done in the 1980's, isn't a great use of time.
+**RQ1.** How have the volume and thematic composition of artificial intelligence research evolved between 2018 and 2025?
 
-In this section, please do a literature review and cite at least **3 academic publications** per group member, and include **internal academic citations**.
+**RQ2.** How is citation impact distributed across AI publications, research topics, and publication types?
 
-**Optional**: Consider using LLM tools to 10X your literature review, e.g. instead of focusing on 3 papers, aim for 30 or more
+**RQ3.** What relationships exist between authorship, institutional collaboration, international collaboration, and scientific impact?
 
-By following these steps, you can 10X the efficiency of your literature review process, gaining more insights while minimizing the time spent on manual reading.
+### Semantic Representation and Knowledge Discovery
 
-1. **Expand Your Literature Search**  
-   Aim to gather a larger pool of papers. Use academic databases (Google Scholar, arXiv, etc.) to find relevant studies and ensure a broad scope.
+**RQ4.** What underlying research themes can be identified through lexical and contextual representations of publication titles and abstracts?
 
-2. **Skim the Abstracts**  
-   Read the abstracts of each paper to quickly understand their focus and identify those most relevant to your topic. Prioritize these papers for deeper analysis.
+**RQ5.** How have the prevalence, diversity, and concentration of semantic research themes changed over time?
 
-3. **Use LLM Tools for Summarization**  
-   Upload the selected papers to an LLM tool capable of text summarization. Have it condense the main points of each paper into a concise, manageable summary (e.g., condense hundreds of pages into a 10-page summary). Carefully review this summary to absorb the key insights.
+**RQ6.** To what extent do different semantic representation methods produce consistent research clusters, and how closely do these clusters align with existing academic topic classifications?
 
-4. **Leverage Interactive LLM Tools**  
-   Use tools like NotebookLM or other AI-based text digesters to ask specific, targeted questions about the papers:
-   - Example questions:
-     - "In the papers uploaded, did any of them explore XYZ?"
-     - "Which paper is most closely related to the following project idea: [explain idea]?"
-   These tools will help you quickly extract relevant information without re-reading entire papers.
+### Citation Networks and Predictive Modeling
+
+**RQ7.** What intellectual connections and research communities can be identified through citation relationships among AI publications?
+
+**RQ8.** To what extent can publication metadata and contextual semantic representations predict future citation impact?
+
+## Literature Review
+
+### The Science of Science and Scholarly Data
+
+The increasing availability of large-scale scholarly databases has enabled researchers to investigate scientific activity from a quantitative perspective. The interdisciplinary field known as the science of science examines how scientific knowledge develops, how researchers collaborate, and how scientific discoveries generate influence over time.
+
+Fortunato et al. provide a comprehensive overview of this field, emphasizing the importance of understanding scientific careers, collaboration networks, innovation, and the distribution of scientific impact [@fortunato2018].
+
+OpenAlex provides an open scholarly information infrastructure that integrates publications, authors, institutions, research topics, and citation relationships. Its accessibility and broad coverage make it particularly suitable for large-scale bibliometric research [@priem2022].
+
+Building on these developments, our project uses OpenAlex to examine the evolution of artificial intelligence research across multiple publication cohorts.
+
+### Semantic Representation and Research Theme Discovery
+
+Traditional bibliometric approaches often rely on predefined research categories or keyword frequencies. Although these methods are useful for identifying broad research trends, they may not fully capture the underlying semantic relationships between publications.
+
+Latent Semantic Analysis (LSA), introduced by Deerwester et al., uses dimensionality reduction to identify latent relationships between terms and documents. This approach provides a foundation for discovering thematic structures beyond direct keyword matching [@deerwester1990].
+
+More recent developments in natural language processing have introduced contextual embedding methods. Sentence-BERT (SBERT), developed by Reimers and Gurevych, produces sentence representations that support efficient semantic similarity comparisons and clustering [@reimers2019].
+
+These two approaches offer complementary perspectives on textual information. While LSA primarily captures patterns of lexical co-occurrence, SBERT provides contextual representations derived from pretrained language models.
+
+Dimensionality reduction methods also play an important role in exploring high-dimensional semantic representations. Uniform Manifold Approximation and Projection (UMAP) provides a framework for visualizing complex data structures in lower-dimensional spaces [@mcinnes2018].
+
+Our project compares lexical and contextual semantic representations to investigate whether different approaches reveal consistent research themes and temporal patterns within artificial intelligence.
+
+### Citation Networks and Knowledge Structure
+
+Scientific publications are interconnected through citation relationships. These connections provide an additional perspective on knowledge organization beyond textual similarity.
+
+Bibliographic coupling, introduced by Kessler, measures relationships between publications based on their shared references. This approach provides a foundation for identifying intellectual connections between research papers, even when they do not directly cite one another [@kessler1963].
+
+Network-based approaches complement semantic analysis by examining how publications are connected through scholarly referencing practices rather than relying exclusively on textual content.
+
+In this project, citation relationships are used to investigate the structural organization of AI research and complement the thematic patterns identified through text-based analysis.
+
+### Scientific Impact and Citation Prediction
+
+Citation counts are widely used as indicators of scholarly attention, although they represent only one dimension of scientific impact.
+
+Wang et al. investigate the long-term citation dynamics of scientific publications, demonstrating how citation trajectories can be modeled through factors associated with publication fitness, immediacy, and aging [@wang2013].
+
+Sinatra et al. examine the evolution of scientific impact across researchers' careers, highlighting the importance of distinguishing individual productivity from the impact of particular scientific contributions [@sinatra2016].
+
+These studies demonstrate that scientific impact is shaped by complex processes and cannot necessarily be explained by a single publication characteristic.
+
+Building on this literature, our project evaluates whether publication metadata and contextual semantic representations provide useful information for predicting citation outcomes within a standardized post-publication period.
+
+### Research Gap and Project Contribution
+
+Existing research provides important foundations for bibliometric analysis, semantic representation, citation network analysis, and scientific impact modeling. However, these approaches capture different dimensions of scholarly activity.
+
+Our project brings these perspectives together within a common empirical setting: artificial intelligence publications from 2018 to 2025.
+
+The main contributions of this project are:
+
+- A longitudinal examination of AI research trends and citation distributions.
+
+- A comparative analysis of lexical and contextual semantic representations.
+
+- An investigation of emerging and declining research themes.
+
+- An examination of intellectual connections through citation relationships.
+
+- An evaluation of the incremental predictive value of semantic information beyond publication metadata.
+
+Rather than assuming that a more sophisticated representation necessarily produces better predictions, we examine both its value for understanding research structure and its limitations for anticipating future citation impact.
+
+## Our Analytical Framework
+
+The project follows an integrated analytical framework consisting of four complementary research components.
+
+```{mermaid}
+flowchart TD
+    A["OpenAlex: 20,000 AI Publications"] --> B["Data Collection and Cleaning"]
+
+    B --> C["Exploratory Data Analysis"]
+    B --> D["Semantic Analysis"]
+    B --> E["Citation Network Analysis"]
+    B --> F["Predictive Modeling"]
+
+    C --> G["Research Trends and Citation Patterns"]
+    D --> H["Semantic Themes and Temporal Evolution"]
+    E --> I["Intellectual Connections"]
+    F --> J["Future Citation Impact"]
+
+    G --> K["Integrated Research Findings"]
+    H --> K
+    I --> K
+    J --> K
+```
+
+### Exploratory Data Analysis
+
+We examine publication characteristics, research trends, citation distributions, and collaboration patterns to establish a descriptive understanding of the AI research landscape.
+
+### Unsupervised Learning
+
+We apply text representation, dimensionality reduction, and clustering techniques to identify underlying research themes.
+
+The main analytical approaches include:
+
+- Term Frequency–Inverse Document Frequency (TF-IDF)
+- Latent Semantic Analysis (LSA)
+- Sentence-BERT (SBERT)
+- K-means clustering
+- Dimensionality reduction and visualization
+- Temporal theme analysis
+- Cross-model and external topic validation
+
+### Citation Network Analysis
+
+We examine citation relationships among AI publications to investigate the structural organization of scientific knowledge and identify intellectual connections that complement text-based research themes.
+
+### Supervised Learning
+
+We apply regression and classification methods to investigate the predictability of future citation impact.
+
+In particular, we compare models based on publication metadata with models that additionally incorporate contextual semantic representations. A chronological evaluation design is used to examine predictive performance on a later publication cohort.
+
+## Explore the Project
+
+This website provides both an accessible overview of our research findings and detailed documentation of the analytical procedures.
+
+| Section | Description |
+|:--------|:------------|
+| [Final Report](report/report.qmd) | Main findings, visualizations, implications, and recommendations |
+| [Data Collection](technical-details/data-collection/main.ipynb) | Data sources, API collection, and sampling procedures |
+| [Data Cleaning](technical-details/data-cleaning/main.ipynb) | Data preprocessing, transformation, and quality validation |
+| [Exploratory Data Analysis](technical-details/eda/main.ipynb) | Research trends, citation patterns, and collaboration |
+| [Unsupervised Learning](technical-details/unsupervised-learning/main.ipynb) | Semantic representations, clustering, and thematic evolution |
+| [Supervised Learning](technical-details/supervised-learning/main.ipynb) | Predictive modeling and semantic feature evaluation |
+| [Progress Log](technical-details/progress-log.qmd) | Project development and team contributions |
+| [LLM Usage Log](technical-details/llm-usage-log.qmd) | Documentation of large language model usage |
 
 
-## Additional Ideas for things to include 
+## References
 
-- **Audience**: Who is this for? Data professionals, businesses, researchers, or curious readers.
-- **Headline**: A captivating title introducing the data science theme (e.g., "Unlocking Insights Through Data Stories").
-- **Introduction**: A brief, engaging overview of what the website offers (e.g., data-driven stories, insights, or case studies).
-- **Questions You Are Addressing**: What do you hope to learn?
-- **Motivation**: Explain why this topic matters, highlighting the importance of data in solving real-world problems.
-- **Key Topics**: List the main focus areas (e.g., machine learning, data visualization, predictive modeling).
-- **Use Cases/Examples**: A brief teaser of compelling stories or case studies you’ve worked on.
-- **Call to Action**: Invite visitors to explore the content, follow along, or contact you for more information.
-- **Visual/Infographic**: Add a simple graphic or visual element to make the page more dynamic.
+::: {#refs}
+:::

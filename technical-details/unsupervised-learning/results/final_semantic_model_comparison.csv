@@ -1,0 +1,12 @@
+metric,LSA,SBERT
+Documents,15714.0,15714.0
+Embedding Dimensions,25.0,384.0
+Number of Clusters,25.0,25.0
+Silhouette Score,0.2157,0.0534
+Davies-Bouldin Index,1.5789,3.287
+Stability ARI,0.903,0.7956
+External ARI,0.428,0.4886
+External NMI,0.5742,0.6455
+External AMI,0.5685,0.6408
+External Homogeneity,0.5386,0.6051
+External Completeness,0.6149,0.6917

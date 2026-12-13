@@ -45,3 +45,49 @@ Also, describe a log of their project roles.
 **W: 10-16-2024** 
 
 * [x] Attend first group meeting
+
+### December 13, 2026 — Semantic Representation and Unsupervised Learning
+
+**Completed Tasks**
+
+- Completed TF-IDF feature extraction and LSA dimensionality reduction.
+- Conducted K-Means hyperparameter selection and clustering stability evaluation.
+- Identified and interpreted 25 LSA-based research themes.
+- Visualized semantic structures using UMAP.
+- Examined temporal changes in research themes between 2018 and 2025.
+- Evaluated research diversity using Shannon entropy and the Herfindahl–Hirschman Index.
+- Implemented token-based chunking to avoid truncating long academic texts.
+- Generated Sentence-BERT embeddings for 15,714 publications using a Tesla T4 GPU through Google Colab.
+- Validated and exported the final 384-dimensional document embeddings.
+
+**Challenges and Solutions**
+
+Local computational resource limitations prevented efficient Sentence-BERT inference. The encoding workflow was therefore migrated to Google Colab, where 22,104 text chunks were successfully processed in approximately 50.4 seconds.
+
+**Next Steps**
+
+- Complete SBERT clustering and thematic interpretation.
+- Compare LSA and SBERT semantic representations.
+- Validate clustering results against OpenAlex topic classifications.
+- Prepare semantic features for supervised citation impact prediction.
+- Integrate citation network features with the predictive modeling framework.
+
+### December 13, 2026 — Jessica Dong
+
+- Generated 384-dimensional Sentence-BERT embeddings
+  for 15,714 AI research publications using Google Colab
+  with GPU acceleration.
+- Implemented token-aware chunking and weighted embedding
+  aggregation to preserve long-document content.
+- Evaluated K-means hyperparameters and clustering stability
+  across multiple random seeds.
+- Identified and interpreted 25 SBERT research themes.
+- Examined temporal changes in research theme prevalence.
+- Compared LSA and SBERT clustering solutions using
+  ARI, NMI, AMI, and publication-level overlap.
+- Evaluated both representations against OpenAlex
+  primary topic classifications.
+- Exported semantic features for downstream predictive
+  modeling and citation network integration.
+- Integrated experimental results and visualizations
+  into the Quarto project.

@@ -1,0 +1,26 @@
+lsa_cluster,lsa_theme,sbert_cluster,sbert_theme,shared_publications,lsa_overlap_pct,sbert_overlap_pct,jaccard_similarity
+22,Federated and Distributed Learning,6,Federated and Distributed Learning,368,89.75609756097562,92.23057644110276,0.8344671201814059
+2,State Estimation and Target Tracking,16,State Estimation and Target Tracking,285,87.42331288343557,94.6843853820598,0.8333333333333334
+20,Medical Imaging and Cancer Diagnosis,24,Medical Imaging and Cancer Diagnosis,582,94.32739059967585,84.47024673439768,0.8038674033149171
+18,Metaheuristic and Evolutionary Optimization,21,Metaheuristic and Evolutionary Optimization,619,86.09179415855354,88.30242510699001,0.7727840199750312
+12,Reinforcement Learning and Robotics,7,Reinforcement Learning and Robotics,768,93.0909090909091,78.04878048780488,0.7377521613832853
+6,Speech Recognition and Processing,9,Speech Recognition and Synthesis,553,84.42748091603053,81.56342182890856,0.708974358974359
+19,Clustering and Unsupervised Learning,8,Clustering and Unsupervised Learning,303,76.51515151515152,88.33819241982506,0.694954128440367
+10,Emotion Recognition and Affective Computing,17,Emotion Recognition and Affective Computing,468,89.14285714285714,74.88,0.6862170087976539
+15,Adversarial Machine Learning and Robustness,14,Adversarial Machine Learning and Robustness,354,87.62376237623762,74.84143763213531,0.6768642447418738
+1,Data Privacy and Privacy-Preserving Technologies,20,Data Privacy and Privacy-Preserving Technologies,366,87.98076923076923,74.39024390243902,0.6752767527675276
+16,Graph Learning and Knowledge Graphs,23,Graph Representation Learning,418,66.88,87.08333333333333,0.6084425036390102
+3,Sentiment Analysis and Social Media,22,Social Media Sentiment and Opinion Mining,581,64.69933184855235,84.57059679767104,0.5786852589641435
+9,"AI Ethics, Governance and Societal Impacts",19,"AI Ethics, Governance and Societal Impacts",560,66.82577565632458,75.5735492577598,0.549558390578999
+4,Statistical Learning and Mathematical Optimization,0,Bayesian Inference and Statistical Learning,413,56.19047619047619,79.57610789980733,0.49108204518430437
+17,Anomaly and Fraud Detection,12,Anomaly Detection and Time Series Analysis,292,68.86792452830188,62.795698924731184,0.48911222780569513
+7,Domain Adaptation and Few-Shot Learning,18,Domain Adaptation and Few-Shot Learning,529,63.35329341317365,63.581730769230774,0.4648506151142355
+8,Neural Network Architectures and Learning,2,Neural Network Architectures and Learning,500,56.30630630630631,69.06077348066299,0.44964028776978415
+23,Semantic Web and Ontologies,3,Semantic Web and Ontologies,314,39.69658659924147,73.0232558139535,0.3461962513781698
+14,Natural Language Processing and Text Representations,5,Natural Language Processing and Text Representations,453,40.44642857142857,51.71232876712328,0.2935839274141283
+5,Fuzzy Logic and Intelligent Control,11,Fuzzy Logic and Expert Systems,212,61.44927536231884,33.4384858044164,0.27640156453715775
+0,Applied Machine Learning and Model Evaluation,13,Applied Classification and Fraud Detection,317,46.82422451994091,38.943488943488944,0.27001703577512776
+13,Classification and Imbalanced Learning,13,Applied Classification and Fraud Detection,281,54.24710424710425,34.52088452088452,0.26736441484300666
+11,Large Language Models and Generative AI,10,Language Models and Text Generation,404,51.861360718870344,31.053036126056877,0.24105011933174225
+21,Machine Translation and Multilingual NLP,10,Language Models and Text Generation,243,55.35307517084283,18.677940046118373,0.1623246492985972
+24,Multi-Agent Systems and Agent-Based Modeling,15,Conversational AI and Dialogue Systems,122,23.968565815324165,20.998278829604132,0.12603305785123967

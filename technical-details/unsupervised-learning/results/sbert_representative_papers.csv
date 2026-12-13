@@ -1,0 +1,126 @@
+sbert_cluster,work_id,title,publication_year,sbert_centroid_distance
+0,W7133243755,Learning via Wasserstein-Based High Probability Generalisation Bounds,2023,0.69694406
+0,W3208814490,Modular Gaussian Processes for Transfer Learning,2021,0.7013957
+0,W4399405521,Understanding Stochastic Natural Gradient Variational Inference,2024,0.7044069
+0,W4403248986,Iterative Methods for Vecchia-Laplace Approximations for Latent Gaussian Process Models,2024,0.70465577
+0,W4401567990,On the Generalization for Transfer Learning: An Information-Theoretic Analysis,2024,0.7049079
+1,W4294266302,Evaluation of deep learning models for sentiment analysis,2022,0.5487117
+1,W4307047021,Comparative Analysis of Deep Learning Approaches for Twitter Text Classification,2022,0.5540239
+1,W3012291233,Sequential Multi-Kernel Convolutional Recurrent Network for Sentiment Classification,2019,0.55774075
+1,W4401342494,Aspect Based Sentiment Analysis Using Self-Attention Based LSTM Model with Word Embedding,2024,0.5617128
+1,W4413980307,Comparative Study of Deep Learning Models for Sentiment Classification in YouTube Comments,2025,0.56225044
+2,W3022236028,"Slim, Sparse, and Shortcut Networks",2018,0.68797493
+2,W4406263813,Review of Deep Learning Methods,2024,0.68822086
+2,W4417250999,The Effect of Depth on the Generalization of Artificial Neural Networks,2025,0.69196224
+2,W4301219494,Universal Solutions of Feedforward ReLU Networks for Interpolations,2022,0.6926181
+2,W3033905287,On the Promise of the Stochastic Generalized Gauss-Newton Method for Training DNNs,2020,0.69478965
+3,W4320510362,Mediating Schema Ontology for Linked Open Data Cloud Integration Using Bottom-Up Schema Mapping,2022,0.61383766
+3,W2989882772,The Vision of Semantic Web,2019,0.6163707
+3,W2929149674,Collation of Diverse Ontology Tools,2019,0.6322955
+3,W3047437958,"From data to knowledge: the relationships between vocabularies, linked data and knowledge graphs",2020,0.63743526
+3,W3216173695,How to extract knowledge of Qualitative Data from Big Textual Data,2021,0.6404338
+4,W4397048604,A possible worlds semantics for trustworthy non-deterministic computations,2024,0.6972747
+4,W4283818956,Reasoning in Non-normal Modal Description Logics,2023,0.6975245
+4,W4285604285,Epistemic Logic of Likelihood and Belief,2022,0.71014076
+4,W4416040980,On the disjunctive rational closure of a conditional knowledge base,2025,0.71516466
+4,W2898949391,Putting the Agents back in the Domain: A Two-Sorted Term-Modal Logic,2018,0.72065365
+5,W4408036857,Colloquial Persian POS (CPPOS) Corpus: A Novel Resource for Part-of-Speech Tagging in Colloquial Persian,2025,0.65472263
+5,W4388827316,Continuous-bag-of-words and Skip-gram for word vector training and text classification,2023,0.6701201
+5,W4389850326,Deep Learning-based POS Tagger and Chunker for Odia Language Using Pre-trained Transformers,2024,0.6850863
+5,W7217096277,SummaGen: Next-Generation Seq-to-Seq Model for Summarizing Unstructured Text,2023,0.6903455
+5,W4317617044,Identifying Landscape Relevant Natural Language using Actively Crowdsourced Landscape Descriptions and Sentence-Transformers,2023,0.69228035
+6,W4309443156,DeceFL: A Principled Decentralized Federated Learning Framework,2021,0.49212426
+6,W3137862937,"Heralding the Future of Federated Learning Framework: Architecture, Tools and Future Directions",2021,0.49676087
+6,W4396506222,U-shaped Split Federated Learning: An Efficient Cross-Device Learning Framework with Enhanced Privacy-preserving,2023,0.5009046
+6,W3211285280,A Personalized Federated Learning Algorithm: an Application in Anomaly Detection,2021,0.5084048
+6,W7217306718,Federated Learning for Cloud-Native Applications: Enhancing Data Privacy in Distributed Systems,2024,0.52254504
+7,W4407759955,"Integrating Reinforcement Learning, Action Model Learning, and Numeric Planning for Tackling Complex Tasks",2025,0.57526183
+7,W2959399500,PAC-Bayes control: learning policies that provably generalize to novel environments,2020,0.5993613
+7,W3094125909,Learning Guidance Rewards with Trajectory-space Smoothing,2020,0.60111046
+7,W2796835114,On Learning Intrinsic Rewards for Policy Gradient Methods,2018,0.6032645
+7,W3034767611,Learning to Reach Goals via Iterated Supervised Learning,2021,0.6094228
+8,W3021800779,IDCUP Algorithm to Classifying Arbitrary Shapes and Densities for Center-based Clustering Performance Analysis,2020,0.58682305
+8,W4249790424,Improved K-means Algorithm Based on Optimizing Initial Cluster Centers and Its Application,2018,0.59787863
+8,W4399686627,A Two-stage Clustering Algorithm Based on Partition and Merge,2023,0.6142652
+8,W4407413317,Unsupervised learning Algorithm in Clustering: A Comparison of Hierarchical and K-means,2024,0.6245033
+8,W4287093390,A New Clustering Method Based on the Inversion Formula,2022,0.62810045
+9,W3155343771,Comparing the Benefit of Synthetic Training Data for Various Automatic Speech Recognition Architectures,2021,0.5846528
+9,W4386536196,Pronunciation Dictionary-Free Multilingual Speech Synthesis Using Learned Phonetic Representations,2023,0.6095345
+9,W3177081939,Recurrent network-based hybrid acoustic model for Automatic Speech Recognition,2021,0.615888
+9,W4210366248,Automatic Speech Recognition for Low-Resource Languages: The Thuee Systems for the IARPA Openasr20 Evaluation,2021,0.61806804
+9,W2900478809,Exploring Open-Source Deep Learning ASR for Speech-to-Text TV program transcription,2018,0.620093
+10,W4385571135,Dynamic and Efficient Inference for Text Generation via BERT Family,2023,0.59192413
+10,W3199834251,Unsupervised Paraphrasing with Pretrained Language Models,2021,0.6008171
+10,W4404782744,NLEBench+NorGLM: A Comprehensive Empirical Analysis and Benchmark Dataset for Generative Language Models in Norwegian,2024,0.61306965
+10,W3174281149,Structural Guidance for Transformer Language Models,2021,0.6147063
+10,W3174049853,Automatic Rephrasing of Transcripts-based Action Items,2021,0.61474407
+11,W2809040052,A fuzzy logic based approach for decision making,2018,0.739173
+11,W4205578834,Fuzzy logic and fuzzy information technology,2021,0.7429808
+11,W4367678119,Sistem Pakar Psikologi Perkembangan Anak Menggunakan Algoritma Cosine,2023,0.7565591
+11,W3145243771,Application of Intellectual Methods of Data Analysis to Improve the Quality of Decision Making in Management of Resources for the Information Media System,2021,0.7654709
+11,W4403824276,RESEARCH OF METHODS AND ALGORITHMS FOR REDUCING FUZZY RULES IN MODELS FOR ASSESSING THE DISCRETE STATE OF OBJECTS,2024,0.76573956
+12,W2968172454,PC2A: Predicting Collective Contextual Anomalies via LSTM With Deep Generative Model,2019,0.6349743
+12,W4229038095,MAD: Self-Supervised Masked Anomaly Detection Task for Multivariate Time Series,2022,0.64137495
+12,W4409431112,Anomaly Detection in IoT-Connected Medical Devices Using Machine Learning for Disease Monitoring,2025,0.6504812
+12,W3164952570,Machine Learning for Anomaly Detection: A Systematic Review,2021,0.6568769
+12,W4399357222,Manufacturing Time Series Data Anomaly Labeling and Semi-SupervisedLearning based Anomaly Detection,2024,0.6569655
+13,W4380997613,Optimizing Neural Networks for Imbalanced Data,2023,0.65901136
+13,W7217176781,Applying Machine Learning to the Detection of Credit Card Fraud,2023,0.66506416
+13,W4312616793,Interpretation of machine learning models using XAI - A study on health insurance dataset,2022,0.6865972
+13,W4417521992,A STACKING ENSEMBLE APPROACH FOR EFFECTIVE BANKING FRAUD DETECTION USING WEIGHTED MACHINE LEARNING MODELS,2025,0.6878482
+13,W4388037914,Handling Imbalanced Data for Improved Classification Performance: Methods and Challenges,2023,0.6940415
+14,W4404344746,Protecting Feed-Forward Networks from Adversarial Attacks Using Predictive Coding,2024,0.4902659
+14,W3208304128,"Adversarial Robustness of Deep Learning: Theory, Algorithms, and Applications",2021,0.5209143
+14,W4415378609,Adversarial Attacks in Computer Vision: Challenges and Defense Strategies,2025,0.5221704
+14,W4394962065,Not So Robust after All: Evaluating the Robustness of Deep Neural Networks to Unseen Adversarial Attacks,2024,0.5243645
+14,W4296340047,Adversarial Attacks and Defenses in Image Classification: A Practical Perspective,2022,0.5326531
+15,W4389519953,Beyond Candidates : Adaptive Dialogue Agent Utilizing Persona and Knowledge,2023,0.6137305
+15,W2807023564,Deep Learning for Conversational AI,2018,0.61490583
+15,W3082549344,The Adapter-Bot: All-In-One Controllable Conversational Model,2021,0.6297142
+15,W4391331269,Helping Language Models Learn More: Multi-Dimensional Task Prompt for Few-shot Tuning,2023,0.6457584
+15,W3177219653,Conversations Are Not Flat: Modeling the Dynamic Information Flow across Dialogue Utterances,2021,0.64784515
+16,W2979626218,"Maneuvering, Multi-Target Tracking using Particle Filters",2019,0.65124565
+16,W2898882907,Performance Evaluation of State Estimators for Airborne Target Tracking Using Multi Sensor Data Fusion,2018,0.6556757
+16,W4411087004,Enhancing Maneuvering Target Tracking with a Proposed Dual Parameterized Extended Kalman Filter in the IMM Framework,2025,0.66413194
+16,W3214285889,Multi-target Joint Tracking and Classification Using the Trajectory PHD Filter,2022,0.67003196
+16,W2889452703,Asynchronous Multi-Sensor Fusion Multi-Target Tracking Method,2018,0.6758098
+17,W4402368188,"Multimodal Emotion Recognition Using Visual, Vocal and Physiological Signals: A Review",2024,0.5808869
+17,W4380986723,Human Emotion Recognition Models Using Machine Learning Techniques,2023,0.5840431
+17,W4367853648,Facial Emotion Recognition,2023,0.58497274
+17,W4389779132,Multimodal Embeddings In Emotion Recognition Research,2023,0.59355915
+17,W4388836337,Recognition of Facial and Vocal Emotional Expressions by SOAR Model,2023,0.59848464
+18,W4415293344,Fixing Background Misclassification in Few-Shot Object Detection via Product of Experts,2025,0.61226475
+18,W3083498881,A general approach to bridge the reality-gap,2020,0.61982614
+18,W4405621218,Narrowing the Focus: Learned Optimizers for Pretrained Models,2024,0.63193655
+18,W4386526950,Transferring Vision-Language Models for Visual Recognition: A Classifier Perspective,2023,0.63258576
+18,W4392904247,Deep Neural Network Models Trained with a Fixed Random Classifier Transfer Better Across Domains,2024,0.6398114
+19,W4238002860,Artificial intelligence and society: Summit of the G7 science academies,2019,0.59096247
+19,W4210445084,CIS Society Officers,2021,0.5950246
+19,W4285086081,Diverse perspectives on bias in AI,2022,0.6065341
+19,W4408262886,ETHICAL CHALLENGES AND OPPORTUNITIES IN ARTIFICIAL INTELLIGENCE DEVELOPMENT,2022,0.60907185
+19,W4388163065,FATE in AI: Towards Algorithmic Inclusivity and Accessibility,2023,0.6124151
+20,W4285230897,Toward Privacy Preservation Using Clustering Based Anonymization: Recent Advances and Future Research Outlook,2022,0.5834088
+20,W3048853384,Efficient and Secure Outsourcing of Differentially Private Data Publishing With Multiple Evaluators,2020,0.5969962
+20,W3094042882,"(τ, m)‐ slicedBucket privacy model for sequential anonymization for improving privacy and utility",2020,0.61258125
+20,W3104406626,Not one but many Tradeoffs: Privacy Vs. Utility in Differentially Private Machine Learning,2020,0.61419564
+20,W7104457949,"Modern Data Privacy Protection Techniques: Current Landscape, Challenges, and Future Directions",2024,0.6145935
+21,W3195755532,RSLBO: Random Selected Leader Based Optimizer,2021,0.6287897
+21,W3025708144,A high-level and adaptive metaheuristic selection algorithm for solving high dimensional bound-constrained continuous optimization problems,2020,0.62968254
+21,W4386879473,HyperDE: An Adaptive Hyper-Heuristic for Global Optimization,2023,0.6454692
+21,W4223501034,A Cox Proportional-Hazards Model Based on an Improved Aquila Optimizer with Whale Optimization Algorithm Operators,2022,0.65395445
+21,W4308415747,Al-Biruni Earth Radius (BER) Metaheuristic Search Optimization Algorithm,2022,0.65742886
+22,W7125705450,Sentiment Analysis of tweets using Supervised Machine Learning,2019,0.5585643
+22,W7219934576,An assessment of data mining techniques reliability in predicting social media sentiments,2022,0.56974316
+22,W3135608939,Sentiment Analysis of Tweets Using Supervised Machine Learning Techniques Based on Term Frequency,2021,0.5700861
+22,W3036492181,SENTIMENTAL ANALYSIS USING TWITTER,2020,0.5710987
+22,W3033679090,Sentiment Analysis Berbasis Algoritma Naïve Bayes Classsifier untuk Identifikasi Persepsi Masyarakat Terhadap Produk / Layanan Perusahaan,2020,0.572664
+23,W3095609162,Survey on graph embeddings and their applications to machine learning problems on graphs,2021,0.545475
+23,W4413318883,Can GNNs Learn Link Heuristics? a Concise Review and Evaluation of Link Prediction Methods,2025,0.5780158
+23,W3188618183,Graph Representation Learning for Social Networks,2021,0.58322674
+23,W4404102180,Data-Centric Graph Learning: A Survey,2024,0.6004014
+23,W3120865897,Representation Learning of Reconstructed Graphs Using Random Walk Graph Convolutional Network,2021,0.6012164
+24,W4408761699,AI-Driven Workflow for Early Breast Cancer Detection Using ResNet50 and Histopathological Images,2025,0.5186221
+24,W4237988928,Breast Lesion Classification in Ultrasound Images Using Deep Convolutional Neural Network,2020,0.541788
+24,W4414197718,A Comparative Study of Deep Learning Models and XAI for Breast Ultrasound Image Classification,2025,0.54441
+24,W2899173431,Imitating Pathologist Based Assessment With Interpretable and Context Based Neural Network Modeling of Histology Images,2018,0.5579635
+24,W3092526504,Breast Cancer Classification Using Deep Learning Approaches and Histopathology Image: A Comparison Study,2020,0.55804026

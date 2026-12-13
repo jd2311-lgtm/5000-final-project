@@ -36,18 +36,41 @@ By combining these perspectives, this project aims to provide a data-driven unde
 
 ## Project at a Glance
 
-| Dataset Characteristic | Description |
-|:-----------------------|:------------|
-| Data Source | OpenAlex |
-| Research Period | 2018–2025 |
-| Total Publications | 20,000 |
-| Publications per Year | 2,500 |
-| Semantic Analysis Corpus | 15,714 publications |
-| Recorded Citation Edges | 549,928 |
-| Publication Types | Articles, conference papers, preprints, and reviews |
-| Research Domain | Artificial Intelligence |
+::: {.stat-grid}
 
-The balanced annual sampling design supports comparisons of research composition across publication years. Changes in absolute publication volume are examined separately using population-level publication counts.
+::: {.stat-card}
+[20,000]{.stat-number}
+
+[AI Publications]{.stat-label}
+:::
+
+::: {.stat-card}
+[2018–2025]{.stat-number}
+
+[Research Period]{.stat-label}
+:::
+
+::: {.stat-card}
+[15,714]{.stat-number}
+
+[Semantic Representations]{.stat-label}
+:::
+
+::: {.stat-card}
+[549,928]{.stat-number}
+
+[Citation Relationships]{.stat-label}
+:::
+
+:::
+
+The balanced annual sampling design supports
+comparisons of research composition across
+publication years.
+
+![Mapping the semantic landscape of artificial intelligence research using contextual document representations.](technical-details/unsupervised-learning/figures/sbert_umap_themes.png){width=100% fig-align="center"}
+
+*Source: Authors' analysis of OpenAlex publication data.*
 
 ## Research Questions
 

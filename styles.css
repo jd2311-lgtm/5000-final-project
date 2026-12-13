@@ -1,0 +1,162 @@
+/* =========================================
+   Georgetown AI Research Project
+   Global Website Styling
+   ========================================= */
+
+:root {
+    --gu-navy: #041E42;
+    --research-blue: #4678A8;
+    --research-teal: #299D8F;
+    --light-gray: #F0F4F8;
+    --text-gray: #344054;
+}
+
+/* Typography */
+
+body {
+    font-family: "Source Sans Pro", system-ui, sans-serif;
+    color: var(--text-gray);
+    line-height: 1.75;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--gu-navy);
+    font-weight: 650;
+}
+
+h2 {
+    margin-top: 2rem;
+}
+
+a {
+    color: #35689A;
+}
+
+/* Navigation */
+
+.navbar {
+    background-color: var(--gu-navy) !important;
+}
+
+.navbar-brand,
+.navbar .nav-link {
+    color: #FFFFFF !important;
+}
+
+.navbar .nav-link:hover {
+    color: #B9D5EE !important;
+}
+
+.navbar .nav-link.active {
+    color: #B9D5EE !important;
+}
+
+/* Page titles */
+
+.quarto-title-block {
+    margin-bottom: 2rem;
+}
+
+.quarto-title .title {
+    font-weight: 700;
+    letter-spacing: -0.025em;
+}
+
+/* Figures */
+
+figure {
+    margin-top: 1.8rem;
+    margin-bottom: 1.8rem;
+}
+
+figcaption {
+    color: #667085;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+/* About Us */
+
+.team-intro {
+    max-width: 900px;
+    margin: 0 auto 3rem auto;
+    font-size: 1.1rem;
+}
+
+.team-profile {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 2.5rem;
+    max-width: 1000px;
+    margin: 2.5rem auto;
+    align-items: start;
+}
+
+.team-photo img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.team-bio h2 {
+    margin-top: 0;
+    border-bottom: none;
+}
+
+.team-bio h3 {
+    font-size: 1.15rem;
+    margin-top: 1.5rem;
+}
+
+/* Homepage statistics */
+
+.stat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.stat-card {
+    background: var(--light-gray);
+    padding: 1.5rem 1rem;
+    border-radius: 8px;
+    text-align: center;
+    border-top: 3px solid var(--research-blue);
+}
+
+.stat-number {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--gu-navy);
+}
+
+.stat-label {
+    display: block;
+    font-size: 0.9rem;
+    color: #526477;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+
+    .team-profile {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .team-photo {
+        max-width: 220px;
+        margin: 0 auto;
+    }
+
+    .stat-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

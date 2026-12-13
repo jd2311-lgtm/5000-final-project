@@ -1,0 +1,114 @@
+---
+title: "About Us"
+subtitle: "Meet the Researchers Behind the Project"
+toc: false
+page-layout: full
+---
+
+::: {.team-intro}
+
+We are graduate students in the Data Science and
+Analytics program at Georgetown University. This project
+reflects our shared interest in artificial intelligence,
+computational research, and data-driven approaches to
+understanding scientific knowledge.
+
+:::
+
+::: {.team-profile}
+
+::: {.team-photo}
+
+![](assets/team/jessica.jpg){fig-alt="Jessica Dong"}
+
+:::
+
+::: {.team-bio}
+
+## Jessica Dong
+
+**M.S. in Data Science & Analytics**  
+Georgetown University
+
+Jessica Dong is a graduate student in the Data Science
+and Analytics program at Georgetown University. She
+received her B.A. at Shanghai University.
+
+Prior to pursuing her graduate studies, Jessica gained
+professional experience in business analytics,
+business planning, and market research.
+
+Her academic research experience includes generative
+AI literacy, quantitative and qualitative research
+methods, and computational approaches to understanding
+digital media. She has contributed to research
+published in *Telecommunications Policy*.
+
+Her current interests include natural language
+processing, machine learning, artificial intelligence,
+and the application of data science to complex
+business and social problems.
+
+Outside of academics, Jessica enjoys traveling,
+hiking, skiing, and exploring different cultures.
+
+### Project Contributions
+
+- Data collection and preprocessing
+- Exploratory data analysis
+- Lexical and contextual semantic representations
+- Research theme discovery and temporal analysis
+- Predictive modeling and semantic feature evaluation
+- Research documentation and website development
+
+[LinkedIn](https://www.linkedin.com/in/jessica-d-6531872ab/)
+&nbsp; | &nbsp;
+[GitHub](https://github.com/jd2311-lgtm)
+
+:::
+
+:::
+
+---
+
+::: {.team-profile}
+
+::: {.team-photo}
+
+<!-- Add teammate's portrait here -->
+
+:::
+
+::: {.team-bio}
+
+## Team Member
+
+**M.S. in Data Science & Analytics**  
+Georgetown University
+
+<!-- Add teammate's academic background,
+professional experience, research interests,
+and personal interests. -->
+
+### Project Contributions
+
+<!-- Add verified project contributions. -->
+
+:::
+
+:::
+
+---
+
+## About This Project
+
+This project was developed as part of DSAN 5000
+at Georgetown University during the Fall 2026 semester.
+
+Our objective is to investigate the evolution of
+artificial intelligence research through the integration
+of bibliometric analysis, semantic representations,
+citation networks, and predictive modeling.
+
+[Explore the Project](index.qmd) |
+[Read the Final Report](report/report.qmd)

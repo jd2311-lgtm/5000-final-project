@@ -11,7 +11,7 @@ execute:
   enabled: false
 
 website:
-  title: "DSAN-5000: Project"
+  title: "DSAN-5000: Project---AI Research Evolution"
   favicon: "assets/gu-logo.png"
   navbar:
     left:
@@ -38,10 +38,15 @@ website:
             href: technical-details/progress-log.qmd
           - text: LLM usage Log
             href: technical-details/llm-usage-log.qmd
+          - text: About Us
+            href: about.qmd
+          - text: References
+            href: references.qmd
 
 format:
   html:
     theme: cosmo
+    css: styles.css
     bibliography:   ./assets/references.bib
     csl:  ./assets/nature.csl
     toc: true

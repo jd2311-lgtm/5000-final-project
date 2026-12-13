@@ -81,7 +81,7 @@ hiking, skiing, and exploring different cultures.
 
 ::: {.team-bio}
 
-## Team Member
+## Bader Alhodithi
 
 **M.S. in Data Science & Analytics**  
 Georgetown University

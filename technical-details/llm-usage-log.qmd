@@ -1,21 +1,233 @@
+cat > technical-details/llm-usage-log.qmd <<'EOF'
 ---
-title: "LLM usage log"
+title: "LLM Usage and Transparency Log"
+toc: true
+toc-depth: 3
 ---
 
-This page can serve as a "catch-all" for LLM use cases that don’t involve content creation, such as reformatting your own ideas, commenting code that you wrote, or proofreading text, PDF summarization.
+## Overview
 
-LLM tools were used in the following way for the tasks below
+This page documents the use of large language model
+tools during the development of our DSAN 5000 project. LLM assistance was provided through OpenAI ChatGPT
+[@chatgpt2026].
 
-## Brainstorming
+LLM assistance was used for project planning,
+technical learning, code development, debugging,
+interpretation, writing, and website implementation.
 
-* To create the initial idea, LLM tools were used to brainstorm ideas and provide feedback and refine the project plan.
+The scope of assistance included generated code
+and draft text, in addition to general consultation.
 
-## Writing: 
+## Tools Used
 
-* Reformating text from bulleted lists into proses 
-* Proofreading
-* Text summarization for literature review 
+| Tool | Purpose |
+|:-----|:--------|
+| OpenAI ChatGPT | Brainstorming, technical explanations, code generation, debugging, interpretation, writing assistance, and website development |
 
-## Code: 
+## Jessica Dong
 
-* Code commenting and explanatory documentation 
+### 1. Project Planning and Brainstorming
+
+LLM assistance was used to explore research questions,
+organize the analytical framework, and discuss possible
+approaches to studying AI research evolution.
+
+Discussion topics included:
+
+- OpenAlex as a scholarly data source
+- Balanced annual sampling
+- Bibliometric and semantic analysis
+- Citation network analysis
+- Future citation impact prediction
+- Project organization and division of analytical tasks
+
+### 2. Data Collection and Preprocessing
+
+ChatGPT assisted with the development and debugging
+of the OpenAlex data collection and preprocessing workflow.
+
+Assistance included:
+
+- API request construction
+- Data collection scripts
+- Abstract reconstruction
+- Missing-value assessment
+- Data validation
+- Parquet file organization
+
+The resulting datasets were inspected using record counts,
+missing-value summaries, identifier uniqueness checks,
+and data structure validation.
+
+### 3. Exploratory Data Analysis
+
+LLM assistance included suggestions for analytical
+methods, generated analysis code, visualization code,
+and draft interpretations.
+
+Topics included:
+
+- Citation distributions and concentration
+- Publication and research topic trends
+- Collaboration patterns
+- Citation normalization
+- Missing abstract coverage
+- Standardized citation follow-up
+
+Interpretations were developed using the numerical
+outputs produced by the analytical notebooks.
+
+### 4. Unsupervised Learning and Semantic Analysis
+
+ChatGPT provided technical explanations and assisted
+with the development of code for:
+
+- TF-IDF feature extraction
+- LSA dimensionality reduction
+- K-means clustering
+- Clustering stability evaluation
+- Sentence-BERT document encoding
+- Token-aware chunking
+- UMAP visualization
+- Temporal theme analysis
+- Cross-model clustering comparison
+- External topic validation
+
+LLM assistance also contributed to the interpretation
+and naming of research themes using representative
+publications and descriptive terms.
+
+The analysis included numerical validation of embedding
+dimensions, document identifier alignment, clustering
+metrics, and agreement with OpenAlex classifications.
+
+### 5. Supervised Learning and Model Diagnostics
+
+LLM assistance was used to develop and debug code
+for citation prediction and semantic feature evaluation.
+
+Specific applications included:
+
+- Construction of two-year citation targets
+- Chronological training and evaluation splits
+- Feature preprocessing pipelines
+- Regression and classification models
+- Model evaluation and visualization
+- Extreme prediction diagnostics
+- Log-transformation sensitivity analysis
+- Comparison of metadata and semantic features
+
+The initial regression results were retained even
+when model performance was poor.
+
+The subsequent sensitivity analysis was documented
+as a post-hoc investigation rather than an independent
+evaluation.
+
+### 6. Research Writing and Literature Review
+
+ChatGPT generated draft text and provided writing
+assistance for:
+
+- Research background and motivation
+- Research questions
+- Literature review organization
+- Academic reference formatting
+- Notebook explanations
+- Interpretation of analytical results
+- Landing page
+- Final report
+- About Us page
+- Project documentation
+
+LLM-generated literature summaries and bibliographic
+suggestions require verification against the original
+academic publications.
+
+Generated drafts require author review and revision
+before final submission.
+
+### 7. GitHub and Website Development
+
+ChatGPT provided troubleshooting guidance and
+generated commands or code for:
+
+- Git branch management
+- Notebook integration
+- Merge conflict resolution
+- Quarto configuration
+- Markdown and YAML formatting
+- CSS styling
+- Report figure generation
+- Website rendering and preview
+
+Git operations and local rendering were performed
+in the project development environment.
+
+## Representative LLM Use Cases
+
+The following entries summarize representative
+interactions. They are paraphrased descriptions,
+not verbatim conversation transcripts.
+
+| Stage | Request Summary | LLM Assistance | Verification Approach |
+|:------|:----------------|:---------------|:----------------------|
+| Planning | Develop research questions for an AI literature project | Suggested research directions and analytical structure | Review project scope and feasibility |
+| Collection | Develop an OpenAlex collection workflow | Suggested and generated Python code | Check API responses and publication counts |
+| Cleaning | Reconstruct abstracts and validate datasets | Generated preprocessing and validation code | Inspect missing values and unique identifiers |
+| Semantic analysis | Process long abstracts using SBERT | Suggested chunking and embedding aggregation | Check embedding dimensions and document alignment |
+| Clustering | Compare LSA and SBERT research themes | Generated comparison code and draft interpretations | Inspect clustering metrics and representative papers |
+| Prediction | Evaluate the incremental value of semantic features | Generated modeling and evaluation code | Compare models using the same evaluation sample |
+| Diagnostics | Investigate unrealistic regression predictions | Suggested diagnostic procedures and transformations | Compare initial and sensitivity analysis results |
+| Writing | Communicate research findings to non-technical readers | Generated report drafts and explanations | Check claims against analytical outputs and revise |
+| Website | Resolve Quarto rendering and navigation issues | Generated configuration and styling suggestions | Inspect the rendered website |
+
+## Limitations and Responsible Use
+
+LLM-generated outputs can contain incorrect code,
+unsupported interpretations, inaccurate citations,
+and methodological errors.
+
+For this project, particular attention is required for:
+
+- Data leakage and chronological evaluation
+- Missing citation history
+- Selection bias in the semantic analysis corpus
+- Interpretation of clustering results
+- Differences between correlation and causation
+- Verification of academic references
+- Consistency between reported results and model outputs
+
+LLM assistance does not constitute independent
+scientific evidence.
+
+The project authors are responsible for understanding
+the analytical methods, verifying the results, and
+ensuring that the submitted work complies with
+course requirements.
+
+## Bader Alhodithi
+
+<!-- Bader: add your own LLM usage disclosure here.
+
+Please include:
+- Tools and model versions used
+- Dates or project stages
+- Representative prompts
+- Code or text generation, if applicable
+- Verification and revision procedures
+
+Do not assume that both team members used LLM tools
+in the same way.
+-->
+
+## Citation of LLM Assistance
+
+This page documents general LLM usage across the project.
+
+Specific LLM-generated code and text must also be
+acknowledged in the corresponding technical notebooks
+and website pages, in accordance with the course
+citation requirements.
+
+EOF

@@ -1,93 +1,238 @@
+cat > technical-details/progress-log.qmd <<'EOF'
 ---
-title: "Progress log"
+title: "Progress Log"
+subtitle: "Project Development and Individual Contributions"
+toc: true
+toc-depth: 3
 ---
 
-Use this page to track your progress and keep a log of your contributions to the project, please update this each time you work on your project, it is generally a good habit to adopt.
+## Project Overview
 
-If you are working as a team, at the end, you can duplicate the project and add it to your individual portfolio websites. If you do, you **MUST** retain attribution to your teammates. Removing attribution would constitute plagiarism.
+**Project:** Mapping the Evolution of Artificial Intelligence
 
-## To-do
+**Course:** DSAN 5000 — Fall 2026
 
-* [ ] Explore possible topics by brainstorming with GPT 
-* [ ] write a technical methods sections for K-means
-* [ ] write a technical methods sections for PCA
+**Team Members:** Jessica Dong and Bader Alhodithi
 
-... etc 
+This page documents the development of our project,
+individual contributions, technical challenges, and
+remaining tasks.
 
-## Member-1:
+[GitHub Repository](https://github.com/jd2311-lgtm/5000-final-project)
 
-Provide their name, a link to their "About Me" page.
+## Project Checklist
 
-Also, describe a log of their project roles.
+- [x] Initialize the Quarto website and GitHub repository
+- [x] Establish the OpenAlex data collection pipeline
+- [x] Conduct pilot data collection and quality assessment
+- [x] Collect 20,000 AI research publications
+- [x] Complete data cleaning and preprocessing
+- [x] Conduct exploratory data analysis
+- [x] Analyze citation distributions and collaboration patterns
+- [x] Compare dimensionality reduction methods
+- [x] Compare clustering algorithms
+- [x] Complete LSA-based semantic analysis
+- [x] Generate Sentence-BERT document embeddings
+- [x] Conduct semantic clustering and temporal analysis
+- [x] Evaluate clustering stability and external agreement
+- [x] Develop baseline supervised learning models
+- [x] Evaluate semantic features for citation prediction
+- [x] Conduct regression diagnostics and sensitivity analysis
+- [x] Build and validate the direct citation network
+- [x] Integrate complementary analytical notebooks
+- [x] Develop the landing page and literature review draft
+- [x] Develop the final report draft and visualizations
+- [x] Create About Us and References pages
+- [ ] Integrate final citation network findings
+- [ ] Verify report figures and numerical results
+- [ ] Review academic references and LLM citations
+- [ ] Complete both team members' biographies
+- [ ] Remove instructional templates and audio resources
+- [ ] Complete final website rendering and deployment
 
-**Weekly project contribution log:**
+## Member 1: Jessica Dong
 
+[About Jessica](../about.qmd#jessica-dong)
 
-**T: 10-15-2024** 
+### Project Responsibilities
 
-* [x] Coordinate with team member to set up weekly meeting time 
+- Data collection and preprocessing
+- Exploratory data analysis
+- Semantic representation and research theme discovery
+- Temporal analysis and clustering validation
+- Semantic feature evaluation for citation prediction
+- Analytical notebook integration
+- Research documentation and website development
 
+### Week 1: December 1–6, 2026
 
-**M: 10-14-2024** 
+#### December 1 — Project Initialization
 
-* [x] Do a first draft of the project landing page 
+- Initialized the GitHub repository and Quarto website.
+- Established the OpenAlex data collection pipeline.
+- Organized the project directory and analytical notebooks.
 
+#### December 4 — Data Collection and Cleaning
 
-## Member-2
+- Conducted pilot data collection and assessed data quality.
+- Collected 20,000 AI research publications from 2018–2025.
+- Implemented a balanced annual sampling design.
+- Reconstructed abstracts from inverted-index representations.
+- Examined missing values and citation data availability.
+- Exported cleaned publication, authorship, topic,
+  citation history, and citation relationship datasets.
+- Integrated the data collection and preprocessing branch.
 
-Provide their name, a link to their "About Me" page.
+### Week 2: December 7–13, 2026
 
-Also, describe a log of their project roles.
+#### December 9 — Analytical Coordination
 
-**Weekly project contribution log:**
+- Merged the initial analytical notebooks contributed
+  by Bader.
+- Reviewed the existing exploratory, unsupervised,
+  and supervised learning analyses.
 
+#### December 12 — Exploratory Data Analysis
 
-**W: 10-16-2024** 
+- Examined publication trends and research topic composition.
+- Analyzed citation distributions and citation concentration.
+- Investigated relationships between collaboration
+  and scientific impact.
+- Examined missing abstract coverage and its implications
+  for subsequent semantic analysis.
+- Documented modeling considerations arising from EDA.
 
-* [x] Attend first group meeting
+#### December 13 — Lexical Semantic Analysis
 
-### December 13, 2026 — Semantic Representation and Unsupervised Learning
-
-**Completed Tasks**
-
-- Completed TF-IDF feature extraction and LSA dimensionality reduction.
-- Conducted K-Means hyperparameter selection and clustering stability evaluation.
-- Identified and interpreted 25 LSA-based research themes.
+- Completed TF-IDF feature extraction.
+- Applied LSA dimensionality reduction.
+- Evaluated K-means clustering configurations.
+- Assessed clustering stability across random seeds.
+- Identified and interpreted 25 lexical research themes.
 - Visualized semantic structures using UMAP.
-- Examined temporal changes in research themes between 2018 and 2025.
-- Evaluated research diversity using Shannon entropy and the Herfindahl–Hirschman Index.
-- Implemented token-based chunking to avoid truncating long academic texts.
-- Generated Sentence-BERT embeddings for 15,714 publications using a Tesla T4 GPU through Google Colab.
-- Validated and exported the final 384-dimensional document embeddings.
+- Examined changes in research theme prevalence over time.
+- Evaluated research diversity using Shannon entropy
+  and the Herfindahl–Hirschman Index.
 
-**Challenges and Solutions**
+#### December 13 — Contextual Semantic Analysis
 
-Local computational resource limitations prevented efficient Sentence-BERT inference. The encoding workflow was therefore migrated to Google Colab, where 22,104 text chunks were successfully processed in approximately 50.4 seconds.
-
-**Next Steps**
-
-- Complete SBERT clustering and thematic interpretation.
-- Compare LSA and SBERT semantic representations.
-- Validate clustering results against OpenAlex topic classifications.
-- Prepare semantic features for supervised citation impact prediction.
-- Integrate citation network features with the predictive modeling framework.
-
-### December 13, 2026 — Jessica Dong
-
-- Generated 384-dimensional Sentence-BERT embeddings
-  for 15,714 AI research publications using Google Colab
-  with GPU acceleration.
-- Implemented token-aware chunking and weighted embedding
-  aggregation to preserve long-document content.
-- Evaluated K-means hyperparameters and clustering stability
-  across multiple random seeds.
-- Identified and interpreted 25 SBERT research themes.
-- Examined temporal changes in research theme prevalence.
-- Compared LSA and SBERT clustering solutions using
+- Implemented token-aware document chunking.
+- Migrated Sentence-BERT inference to Google Colab.
+- Generated 384-dimensional embeddings for 15,714
+  research publications.
+- Evaluated clustering configurations and stability.
+- Identified and interpreted 25 contextual research themes.
+- Examined emerging and declining research themes.
+- Compared LSA and SBERT clustering results using
   ARI, NMI, AMI, and publication-level overlap.
-- Evaluated both representations against OpenAlex
-  primary topic classifications.
-- Exported semantic features for downstream predictive
-  modeling and citation network integration.
-- Integrated experimental results and visualizations
-  into the Quarto project.
+- Evaluated agreement with OpenAlex topic classifications.
+- Exported semantic features for predictive modeling.
+
+#### December 13 — Supervised Learning
+
+- Constructed standardized two-year citation outcomes.
+- Validated citation history coverage and consistency.
+- Established a chronological training and evaluation split.
+- Compared metadata-only models with models incorporating
+  contextual semantic features.
+- Evaluated citation count regression and high-impact
+  publication classification.
+- Investigated extreme regression predictions.
+- Conducted a log-transformation sensitivity analysis.
+- Documented predictive limitations and exported results.
+
+#### December 13 — Notebook Integration
+
+- Integrated Bader's baseline supervised learning models
+  with the semantic feature ablation analysis.
+- Combined complementary unsupervised learning experiments.
+- Integrated standardized citation follow-up analysis
+  into the exploratory data analysis notebook.
+- Resolved Git merge conflicts while preserving
+  both team members' analytical contributions.
+- Verified that integrated notebooks rendered successfully.
+
+#### December 13 — Website and Research Documentation
+
+- Developed the project landing page and literature
+  review draft with LLM assistance.
+- Prepared the non-technical final report draft
+  with LLM assistance.
+- Organized research visualizations for the final report.
+- Created independent About Us and References pages.
+- Applied consistent website styling and navigation.
+- Tested the website using Quarto Preview.
+
+### Technical Challenges and Solutions
+
+| Challenge | Solution |
+|:----------|:---------|
+| Limited local computing resources | Migrated SBERT inference to Google Colab with GPU acceleration. |
+| Long academic abstracts | Implemented token-aware chunking and weighted embedding aggregation. |
+| Highly skewed citation outcomes | Examined extreme predictions and conducted a log-transformation sensitivity analysis. |
+| Differences between analytical data snapshots | Recomputed selected EDA results using the current cleaned dataset. |
+| Git notebook merge conflicts | Preserved backups and integrated complementary notebook sections. |
+| Website rendering and styling issues | Verified source files, configuration settings, and Quarto Preview. |
+
+## Member 2: Bader Alhodithi
+
+[About Bader](../about.qmd#bader-alhodithi)
+
+### Project Responsibilities
+
+- Exploratory analysis of publication coverage and citations
+- Comparative dimensionality reduction
+- Comparative clustering analysis
+- Baseline supervised learning models
+- Citation network construction and validation
+
+### Week 2: December 7–13, 2026
+
+#### December 9 — Exploratory Data Analysis
+
+- Analyzed publication data coverage and AI topic trends.
+- Examined citation distributions.
+- Investigated standardized two-year citation follow-up.
+
+#### December 9 — Unsupervised Learning
+
+- Compared PCA and t-SNE visualizations of AI abstracts.
+- Compared K-means, DBSCAN, and Ward clustering.
+
+#### December 9 — Supervised Learning
+
+- Established a chronological data split.
+- Developed citation regression models.
+- Evaluated binary classifiers for high citation impact.
+- Compared multiclass classifiers for AI research topics.
+
+#### December 13 — Citation Network Analysis
+
+- Constructed the direct citation network.
+- Conducted initial network validation.
+
+<!-- Bader: please verify these entries and add any
+additional experiments, technical challenges, meetings,
+and contributions not reflected in the Git history. -->
+
+## Remaining Tasks
+
+- Integrate and interpret the final citation network results.
+- Verify consistency between the report and technical notebooks.
+- Review and revise LLM-assisted content.
+- Complete individual LLM usage disclosures.
+- Conduct final website quality assurance.
+- Deploy the completed project.
+
+## Contribution and Attribution
+
+This project represents collaborative work by Jessica Dong
+and Bader Alhodithi. Individual contributions are documented
+above, while the GitHub commit history provides additional
+records of project development.
+
+Both team members will retain appropriate attribution
+if the project is subsequently included in individual
+academic or professional portfolios.
+
+EOF

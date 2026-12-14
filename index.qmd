@@ -92,7 +92,7 @@ publication years.
 
 ### Citation Networks and Predictive Modeling
 
-**RQ7.** What intellectual connections and research communities can be identified through citation relationships among AI publications?
+**RQ7.** Does incorporating contextual semantic representations improve future citation impact prediction beyond publication metadata alone?
 
 **RQ8.** To what extent can publication metadata and contextual semantic representations predict future citation impact?
 

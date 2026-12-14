@@ -127,7 +127,7 @@ in the Technical Details section of this website.
 
 ## 3. The Changing Landscape of AI Research
 
-### A Shift Toward Emerging Technologies
+### 3.1 A Shift Toward Emerging Technologies
 
 The development of artificial intelligence is reflected
 not only in technological innovation but also in the
@@ -157,7 +157,7 @@ beyond improvements in model performance to address
 questions involving scalability, responsible development,
 data privacy, and societal consequences.
 
-### Changing Research Priorities
+### 3.2 Changing Research Priorities
 
 At the same time, several established research themes,
 including semantic web technologies, traditional
@@ -177,7 +177,7 @@ foundations.
 
 ## 4. Scientific Attention Is Highly Unequal
 
-### A Small Number of Publications Receive Most Citations
+### 4.1 A Small Number of Publications Receive Most Citations
 
 Scientific influence is distributed unevenly across
 AI publications.
@@ -212,7 +212,7 @@ Citation-based research evaluation should consider
 publication age, research field, and the broader
 distribution of scholarly attention.
 
-### Publication Type Matters
+### 4.2 Publication Type Matters
 
 Older publications generally have more opportunities
 to accumulate citations than recently published work.
@@ -244,7 +244,7 @@ be interpreted cautiously and should not be treated as
 evidence that publication type directly causes higher
 scientific impact.
 
-### Research Collaboration and Scientific Impact
+### 4.3 Research Collaboration and Scientific Impact
 
 Our exploratory analysis also identifies positive
 associations between research collaboration and
@@ -261,7 +261,7 @@ also contribute to differences in citation outcomes.
 
 ## 5. Mapping the Semantic Landscape of AI
 
-### Discovering Research Themes Beyond Keywords
+### 5.1 Discovering Research Themes Beyond Keywords
 
 Traditional research classifications provide useful
 categories, but scientific publications frequently
@@ -302,7 +302,7 @@ The map is a simplified visualization of complex textual
 relationships and should not be interpreted as an exact
 measurement of intellectual distance.
 
-### Emerging and Declining Research Themes
+### 5.2 Emerging and Declining Research Themes
 
 The contextual semantic analysis identifies several
 important changes in research composition.
@@ -335,7 +335,7 @@ However, both approaches analyze the same underlying
 corpus and should not be treated as independent
 replications.
 
-### Research Diversity and Concentration
+### 5.3 Research Diversity and Concentration
 
 Research evolution involves not only the emergence of
 individual topics but also changes in the overall
@@ -360,7 +360,7 @@ less innovative. Rather, it highlights changes in how
 research activity is distributed across the identified
 thematic landscape.
 
-### Do Different Methods Tell the Same Story?
+### 5.4 Do Different Methods Tell the Same Story?
 
 Although the two text-based approaches identify many
 similar research areas, they do not organize every
@@ -398,7 +398,7 @@ citations and shared references, we identify intellectual
 connections that may not be apparent from textual
 similarity alone.
 
-### Direct Citation Relationships
+### 6.1 Direct Citation Relationships
 
 Among the 20,000 sampled publications, we identified
 5,105 direct citation relationships. However, approximately
@@ -422,7 +422,7 @@ This finding highlights the prominent position of
 large language model research within the observed
 citation network.
 
-### Discovering Research Communities Through Shared References
+### 6.2 Discovering Research Communities Through Shared References
 
 To obtain a more comprehensive view of intellectual
 connections, we examine bibliographic coupling, which
@@ -470,7 +470,7 @@ These findings reveal both specialized research
 communities and broader intellectual connections
 within AI research.
 
-### Connecting Semantic and Citation Structures
+### 6.3 Connecting Semantic and Citation Structures
 
 An important question is whether publications discussing
 similar research topics also draw upon similar scientific
@@ -539,7 +539,7 @@ see the [Citation Network Analysis](../technical-details/citation-network.ipynb)
 
 ## 7. Can We Predict Future Scientific Impact?
 
-### Predicting High-Impact Publications
+### 7.1 Predicting High-Impact Publications
 
 Understanding the structure of scientific research
 raises an important practical question:
@@ -567,7 +567,7 @@ at least eight citations during the first two complete
 calendar years after publication. This threshold is
 determined from the training data.
 
-### Does Semantic Information Improve Prediction?
+### 7.2 Does Semantic Information Improve Prediction?
 
 ![Comparison of high-impact publication prediction using metadata alone and metadata combined with contextual semantic information.](figures/predictive_performance.png){width=95% fig-align="center"}
 
@@ -603,7 +603,7 @@ depends on the intended application and the relative
 costs of overlooking influential research versus
 incorrectly identifying publications as high-impact.
 
-### Predicting Exact Citation Counts Is More Difficult
+### 7.3 Predicting Exact Citation Counts Is More Difficult
 
 Predicting the precise number of future citations
 proves substantially more challenging.
@@ -629,7 +629,7 @@ examining the evaluation results, it should be interpreted
 as an exploratory robustness check rather than an
 independent confirmation of predictive performance.
 
-### Understanding Is Not the Same as Predicting
+### 7.4 Understanding Is Not the Same as Predicting
 
 One of the most important findings of this project is
 the distinction between understanding research themes
@@ -650,7 +650,7 @@ resources, and unexpected technological developments.
 
 ## 8. Implications and Recommendations
 
-### For Researchers
+### 8.1 For Researchers
 
 Semantic analysis can support literature discovery by
 identifying related publications and emerging research
@@ -666,7 +666,7 @@ by identifying publications that draw upon common
 scientific foundations, even when their research topics
 or terminology differ.
 
-### For Universities and Research Institutions
+### 8.2 For Universities and Research Institutions
 
 Changes in research theme prevalence can provide useful
 signals for strategic planning, interdisciplinary
@@ -679,7 +679,7 @@ or long-term research value.
 Established research areas may remain essential even
 when their relative prominence declines.
 
-### For Funding Organizations and Policymakers
+### 8.3 For Funding Organizations and Policymakers
 
 The concentration of citations demonstrates the
 limitations of relying exclusively on citation-based
@@ -689,7 +689,7 @@ Research evaluation should incorporate multiple
 measures, including originality, methodological quality,
 societal relevance, and long-term scientific potential.
 
-### For Developers of Research Analytics Tools
+### 8.4 For Developers of Research Analytics Tools
 
 Predictive models should be designed around specific
 decision-making objectives rather than assuming that

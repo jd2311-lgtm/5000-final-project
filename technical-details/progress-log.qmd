@@ -56,8 +56,8 @@ remaining tasks.
 - [x] Verify report figures and numerical results
 - [x] Review academic references and LLM citations
 - [x] Complete both team members' biographies
-- [ ] Remove instructional templates and audio resources
-- [ ] Complete final website rendering and deployment
+- [x] Remove instructional templates and audio resources
+- [x] Complete final website rendering and deployment
 
 ## Member 1: Jessica Dong
 
@@ -277,17 +277,6 @@ remaining tasks.
 | Different samples in the citation network and semantic analyses | Checked OpenAlex work IDs, identified the sample mismatch, and rebuilt the network using the files that matched the semantic analysis. Compared LSA, SBERT, and Louvain on the same 11,795 papers. |
 | Different amounts of time to accumulate citations | Used the first two full calendar years after publication as a common observation window and evaluated the prediction models on a later publication cohort. |
 | Larger communities had more opportunities to form links | Reported cross-community link weight per paper alongside total link weight and the number of connected communities. |
-
-## Remaining Tasks
-
-- Verify that the report’s figures and numerical results match the
-  technical notebooks from our current run.
-- Add and verify method references and acknowledgments for
-  LLM-assisted code and text.
-- Remove any remaining assignment instructions and template audio.
-- Render the final website and check navigation, figures, and links.
-- Deploy the website to Georgetown Domains and verify the public URL.
-- Prepare the combined PDF and the website and code ZIPs for Canvas.
 
 ## Contribution and Attribution
 

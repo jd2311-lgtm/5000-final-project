@@ -30,11 +30,13 @@ Four major findings emerge from our analysis:
   The most-cited 1% of publications account for approximately
   42% of all recorded citations.
 
-- **Different approaches reveal complementary research
-  structures.** Traditional text analysis and contextual
-  language representations identify many shared research
-  themes, while also revealing different patterns of
-  thematic organization.
+- **Semantic and citation analyses reveal complementary
+  research structures.** Shared-reference networks connect
+  approximately 73% of sampled publications and reveal 91
+  research communities. Text-based research themes partially
+  align with these communities, suggesting that thematic
+  similarity and shared intellectual foundations capture
+  distinct aspects of scientific knowledge.
 
 - **Understanding research themes does not necessarily
   translate into better impact prediction.** Adding
@@ -658,6 +660,12 @@ Researchers should consider combining multiple text
 representations and existing topic classifications
 when exploring interdisciplinary literature.
 
+Combining semantic similarity with shared-reference
+relationships may further improve literature discovery
+by identifying publications that draw upon common
+scientific foundations, even when their research topics
+or terminology differ.
+
 ### For Universities and Research Institutions
 
 Changes in research theme prevalence can provide useful
@@ -725,6 +733,23 @@ through interpretation. Alternative representations,
 clustering choices, and topic definitions may produce
 different results.
 
+**Citation network coverage.** The direct citation network
+captures only relationships between sampled publications.
+Bibliographic coupling improves network coverage but remains
+dependent on the completeness of recorded references and
+the selected shared-reference threshold.
+
+**Community interpretation.** Network communities depend
+on graph construction, edge weighting, and community
+detection methods. Alternative analytical choices may
+produce different community structures.
+
+**Cross-method comparison.** The comparison between
+semantic clusters and network communities is restricted
+to 11,795 publications with assignments under all three
+approaches. The observed agreement may not generalize
+to publications excluded from this matched sample.
+
 **Predictive evaluation.** The prediction analysis uses
 a chronological split, but publication metadata are
 obtained from a later database snapshot. Some information
@@ -755,6 +780,13 @@ have gained prominence within the analyzed literature.
 Traditional and contextual text representations reveal
 complementary perspectives on the organization and
 evolution of scientific knowledge.
+Citation network analysis further reveals the shared
+intellectual foundations of AI research. Bibliographic
+coupling substantially expands network coverage, while
+the partial agreement between semantic clusters and
+citation communities demonstrates that research content
+and intellectual connectivity represent complementary
+dimensions of scientific knowledge.
 
 However, the ability to identify meaningful research
 themes does not necessarily translate into improved

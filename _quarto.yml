@@ -1,57 +1,63 @@
 project:
   type: website
-  resources:
-    - audio
   render:
     - "*.qmd"
     - "*.ipynb"
     - "!xtra"
+    - "!instructions/**"
+    - "!**/instructions.qmd"
+    - "!technical-details/unsupervised-learning/sbert_analysis.ipynb"
 
 execute:
   enabled: false
 
 website:
-  title: "DSAN-5000: Project---AI Research Evolution"
+  title: "Mapping the Evolution of Artificial Intelligence"
   favicon: "assets/gu-logo.png"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - href: instructions/overview.qmd
-        text: Instructions
 
       - href: report/report.qmd
         text: Report
-      - text: "Technical details"
-        menu: 
-          - text: Data-collection
-            href: technical-details/data-collection/main.ipynb 
-          - text: Data-cleaning
-            href: technical-details/data-cleaning/main.ipynb 
+
+      - text: "Technical Details"
+        menu:
+          - text: Data Collection
+            href: technical-details/data-collection/main.ipynb
+
+          - text: Data Cleaning
+            href: technical-details/data-cleaning/main.ipynb
+
           - text: Exploratory Data Analysis
-            href: technical-details/eda/main.ipynb 
+            href: technical-details/eda/main.ipynb
+
           - text: Unsupervised Learning
-            href: technical-details/unsupervised-learning/main.ipynb 
+            href: technical-details/unsupervised-learning/main.ipynb
+
           - text: Supervised Learning
             href: technical-details/supervised-learning/main.ipynb
+
           - text: Citation Network
             href: technical-details/citation-network.ipynb
+
           - text: Progress Log
             href: technical-details/progress-log.qmd
-          - text: LLM usage Log
+
+          - text: LLM Usage Log
             href: technical-details/llm-usage-log.qmd
-          - text: About Us
-            href: about.qmd
-          - text: References
-            href: references.qmd
+
+      - text: About Us
+        href: about.qmd
+
+      - text: References
+        href: references.qmd
 
 format:
   html:
     theme: cosmo
     css: styles.css
-    bibliography:   ./assets/references.bib
-    csl:  ./assets/nature.csl
+    bibliography: ./assets/references.bib
+    csl: ./assets/nature.csl
     toc: true
-
-
-

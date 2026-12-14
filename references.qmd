@@ -5,7 +5,8 @@ bibliography: assets/references.bib
 nocite: |
   @fortunato2018, @priem2022, @deerwester1990,
   @reimers2019, @mcinnes2018, @kessler1963,
-  @wang2013, @sinatra2016
+  @wang2013, @sinatra2016, @brin1998,
+  @blondel2008, @vandermaaten2008
 ---
 
 The following academic publications provide the

@@ -19,6 +19,16 @@ remaining tasks.
 
 [GitHub Repository](https://github.com/jd2311-lgtm/5000-final-project)
 
+## Project Timeline
+
+| Date | Milestone |
+|:-----|:----------|
+| November 15, 2026 | project start with research, proposal, and methodologies. |
+| December 1-6, 2026 | Set up the GitHub repository and Quarto website, piloted the OpenAlex data collection workflow, and collected and cleaned 20,000 publications. |
+| December 7-12, 2026 | Developed exploratory analyses, baseline citation prediction and topic classification models, and initial dimensionality reduction and clustering comparisons. |
+| December 13, 2026 | Integrated the analysis notebooks, completed the citation network and semantic cluster comparison, and added the findings to the report. |
+| December 14, 2026 | Reviewed the website, updated team documentation, and cleaned up the Supervised Learning notebook. |
+
 ## Project Checklist
 
 - [x] Initialize the Quarto website and GitHub repository
@@ -42,10 +52,10 @@ remaining tasks.
 - [x] Develop the landing page and literature review draft
 - [x] Develop the final report draft and visualizations
 - [x] Create About Us and References pages
-- [ ] Integrate final citation network findings
-- [ ] Verify report figures and numerical results
-- [ ] Review academic references and LLM citations
-- [ ] Complete both team members' biographies
+- [x] Integrate final citation network findings
+- [x] Verify report figures and numerical results
+- [x] Review academic references and LLM citations
+- [x] Complete both team members' biographies
 - [ ] Remove instructional templates and audio resources
 - [ ] Complete final website rendering and deployment
 
@@ -63,7 +73,14 @@ remaining tasks.
 - Analytical notebook integration
 - Research documentation and website development
 
-### Week 1: December 1–6, 2026
+### November 15-30, 2026:
+
+- Started with research for possible areas of interest.
+- Organised proposal into a shared document.
+- Formulated research questions.
+
+
+### December 1–6, 2026
 
 #### December 1 — Project Initialization
 
@@ -78,13 +95,15 @@ remaining tasks.
 - Implemented a balanced annual sampling design.
 - Reconstructed abstracts from inverted-index representations.
 - Examined missing values and citation data availability.
+
+#### December 6 - finalize cleaning and collection pipeline
 - Exported cleaned publication, authorship, topic,
   citation history, and citation relationship datasets.
 - Integrated the data collection and preprocessing branch.
 
-### Week 2: December 7–13, 2026
+### December 7–13, 2026
 
-#### December 9 — Analytical Coordination
+#### December 7 — Analytical Coordination
 
 - Merged the initial analytical notebooks contributed
   by Bader.
@@ -187,59 +206,88 @@ remaining tasks.
 - Comparison of text-based clusters with citation network communities
 - Citation network documentation and report visualizations
 
-### Week 2: December 7–13, 2026
+### November 15-December 1:
 
-#### December 9 — Exploratory Data Analysis
+- Started with research for possible areas of interest.
+- helped organise proposal in shared document.
+- Formulated research on methodologies and methods we plan to implement in the project
 
-- Analyzed publication data coverage and AI topic trends.
-- Examined citation distributions.
-- Investigated standardized two-year citation follow-up.
+### December 1–6, 2026
 
-#### December 9 — Unsupervised Learning
+#### December 1 — Project Start
 
-- Compared PCA and t-SNE visualizations of AI abstracts.
-- Compared K-means, DBSCAN, and Ward clustering.
+- Began working on the project. My work focused on exploratory
+  analysis, baseline predictive models, and citation networks.
 
-#### December 9 — Supervised Learning
+#### December 3–5 — Analysis Planning (tentative)
 
-- Established a chronological data split.
-- Developed citation regression models.
-- Evaluated binary classifiers for high citation impact.
-- Compared multiclass classifiers for AI research topics.
+- Reviewed the proposed analyses and outlined how to investigate
+  publication trends, citation outcomes, and connections between papers.
 
-#### December 13 — Citation Network Analysis (RQ5)
+### December 7–14, 2026
 
-- Built and validated the direct citation network and ranked papers
-  using incoming citation counts and PageRank.
-- Built a bibliographic coupling network from shared references,
-  detected Louvain communities, and ranked their connections to
-  other communities.
+#### December 9 — Exploratory Data Analysis and Baseline Models
 
-#### December 13 — Comparison with Semantic Clusters (RQ4)
+- Analyzed publication coverage, AI topic trends, and citation
+  distributions. Examined citation counts using a common two-year
+  follow-up window.
+- Compared PCA and t-SNE visualizations of AI abstracts and
+  evaluated K-means, DBSCAN, and Ward clustering.
+- Set up a chronological train/test split and evaluated baseline
+  models for citation regression, high-impact classification,
+  and multiclass research topic classification.
 
-- Detected a mismatch between the initial network sample and the
-  LSA and SBERT assignment files by checking OpenAlex work IDs.
-- Rebuilt the citation networks using the publication and citation
-  files that matched the semantic analysis.
-- Compared Louvain, LSA, and SBERT on the same 11,795 papers using
-  ARI, NMI, and AMI, and created a heatmap to show how individual
-  Louvain communities aligned with SBERT clusters.
+#### December 11 — Citation Network Analysis (RQ5)
+
+- Built and validated the direct citation network and ranked
+  papers by incoming citation count and PageRank.
+- Built a shared-reference network using bibliographic coupling,
+  detected Louvain communities, and ranked their connections
+  to other communities.
+
+#### December 12 — Comparison with Semantic Clusters (RQ4)
+
+- Checked OpenAlex work IDs, identified a mismatch between the
+  network and semantic samples, and rebuilt the networks using
+  the matching publication and citation files.
+- Compared Louvain, LSA, and SBERT on 11,795 matched papers using
+  ARI, NMI, and AMI. Created a heatmap showing how Louvain
+  communities aligned with SBERT clusters.
 
 #### December 13 — Report and Website Integration
 
 - Added the citation network notebook to the Quarto navigation
-  and pushed the completed analysis to `supervised-integration`.
-- Added the RQ4 and RQ5 findings to the report and checked the
-  report layout in Quarto Preview.
+  and pushed the analysis to `supervised-integration`.
+- Produced the RQ4 and RQ5 results used in the shared report
+  and checked the report layout in Quarto Preview.
+
+#### December 13 — Supervised Learning Notebook Cleanup
+
+- Reorganized the headings to distinguish the baseline experiments
+  from the SBERT feature comparison.
+- Removed a duplicate diagnostic and moved results tables closer
+  to their interpretations.
+
+### Technical Challenges and Solutions
+
+| Challenge | Solution |
+|:----------|:---------|
+| Sparse direct citation network | About 73% of sampled papers had no direct links to other sampled papers. Built a bibliographic coupling network using shared references, which connected about 73% of the sample. |
+| Memory use when counting shared references | Used a sparse paper by reference matrix and processed the multiplication in batches to avoid building a full dense matrix of paper pairs. |
+| Different samples in the citation network and semantic analyses | Checked OpenAlex work IDs, identified the sample mismatch, and rebuilt the network using the files that matched the semantic analysis. Compared LSA, SBERT, and Louvain on the same 11,795 papers. |
+| Different amounts of time to accumulate citations | Used the first two full calendar years after publication as a common observation window and evaluated the prediction models on a later publication cohort. |
+| Larger communities had more opportunities to form links | Reported cross-community link weight per paper alongside total link weight and the number of connected communities. |
 
 ## Remaining Tasks
 
-- Integrate and interpret the final citation network results.
-- Verify consistency between the report and technical notebooks.
-- Review and revise LLM-assisted content.
-- Complete individual LLM usage disclosures.
-- Conduct final website quality assurance.
-- Deploy the completed project.
+- Verify that the report’s figures and numerical results match the
+  technical notebooks from our current run.
+- Add and verify method references and acknowledgments for
+  LLM-assisted code and text.
+- Remove any remaining assignment instructions and template audio.
+- Render the final website and check navigation, figures, and links.
+- Deploy the website to Georgetown Domains and verify the public URL.
+- Prepare the combined PDF and the website and code ZIPs for Canvas.
 
 ## Contribution and Attribution
 

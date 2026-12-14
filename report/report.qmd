@@ -389,16 +389,151 @@ literature.
 
 ## 6. Intellectual Connections in AI Research
 
-<!--
-Add the verified citation network findings here.
+While semantic analysis reveals what researchers study,
+citation relationships provide another perspective on how
+scientific knowledge is connected. By examining direct
+citations and shared references, we identify intellectual
+connections that may not be apparent from textual
+similarity alone.
 
-Suggested content:
-- Network size and connectivity
-- Important publications or research communities
-- Citation network visualization
-- Relationship between citation structure and semantic themes
-- Limitations associated with sampled citation networks
--->
+### Direct Citation Relationships
+
+Among the 20,000 sampled publications, we identified
+5,105 direct citation relationships. However, approximately
+73% of publications had no direct citation links to other
+papers within the sample.
+
+This limited connectivity reflects the challenges of
+studying citation networks using a sampled research
+corpus. A publication may be influential within the
+broader scientific literature without being directly
+connected to other publications in our dataset.
+
+Despite this limitation, several publications occupy
+prominent positions within the network. *Llama 2:
+Open Foundation and Fine-Tuned Chat Models*, published
+in 2023, ranks first in both incoming citation count
+and PageRank, receiving 159 citations from other
+sampled publications.
+
+This finding highlights the prominent position of
+large language model research within the observed
+citation network.
+
+### Discovering Research Communities Through Shared References
+
+To obtain a more comprehensive view of intellectual
+connections, we examine bibliographic coupling, which
+connects publications that cite common sources.
+
+Two publications are connected when they share at
+least two references, even if they do not cite each
+other directly.
+
+![Publication coverage of direct citation and shared-reference networks.](figures/network_coverage.png){width=85% fig-align="center"}
+
+The shared-reference network identifies 968,658
+relationships and connects approximately 73% of the
+sampled publications, compared with only 27% in the
+direct citation network.
+
+Using Louvain community detection, we identify 91
+research communities with a weighted modularity
+of 0.545.
+
+| Network characteristic | Result |
+|:---|---:|
+| Sampled publications | 20,000 |
+| Direct citation relationships | 5,105 |
+| Shared-reference relationships | 968,658 |
+| Direct network coverage | 26.67% |
+| Shared-reference network coverage | 72.98% |
+| Research communities | 91 |
+| Weighted modularity | 0.545 |
+
+: Summary of citation network characteristics. {#tbl-network-summary}
+
+The identified communities vary considerably in their
+thematic composition. For example, one community
+contains 843 publications, of which 82.3% are classified
+by OpenAlex as research on privacy-preserving
+technologies.
+
+Other communities encompass broader research areas.
+The community associated primarily with domain
+adaptation and few-shot learning exhibits the
+strongest total cross-community connections.
+
+These findings reveal both specialized research
+communities and broader intellectual connections
+within AI research.
+
+### Connecting Semantic and Citation Structures
+
+An important question is whether publications discussing
+similar research topics also draw upon similar scientific
+knowledge.
+
+To investigate this relationship, we compare the research
+themes identified through traditional text analysis
+(LSA), contextual language representations (SBERT),
+and shared-reference network communities (Louvain).
+
+A total of 11,795 publications have assignments under
+all three approaches, representing approximately 59%
+of the original publication sample.
+
+![Agreement between semantic clusters and citation network communities across 11,795 matched publications.](figures/semantic_network_agreement.png){width=95% fig-align="center"}
+
+Three major findings emerge from this comparison.
+
+**Semantic and citation structures partially overlap.**
+Both text-based approaches demonstrate positive
+agreement with the citation network communities,
+suggesting that thematic similarity and shared
+intellectual foundations are related.
+
+**Contextual representations show slightly stronger
+network agreement.** The Adjusted Rand Index increases
+from 0.227 for LSA to 0.249 for SBERT. Similar differences
+are observed across the other agreement measures.
+However, these differences do not establish statistical
+significance.
+
+**Text-based approaches agree more strongly with each
+other.** The agreement between LSA and SBERT is higher
+than the agreement between either semantic representation
+and the citation network communities.
+
+These results suggest that thematic similarity and
+shared intellectual foundations represent related but
+distinct dimensions of scientific knowledge.
+
+Publications addressing similar problems may draw upon
+different methodological traditions, while publications
+studying different topics may rely on common foundational
+research.
+
+Rather than treating semantic clustering and citation
+network analysis as interchangeable approaches, our
+findings demonstrate the value of combining them to
+obtain a more comprehensive understanding of AI research.
+
+::: {.callout-note appearance="simple"}
+## Key Takeaway
+
+Semantic analysis reveals what researchers study,
+while citation network analysis reveals the shared
+knowledge foundations underlying their research.
+
+Combining these perspectives provides a more complete
+understanding of the intellectual organization of
+artificial intelligence research.
+:::
+
+For detailed network construction, centrality measures,
+community detection, and clustering agreement analysis,
+see the [Citation Network Analysis](../technical-details/citation-network.ipynb).
 
 ## 7. Can We Predict Future Scientific Impact?
 

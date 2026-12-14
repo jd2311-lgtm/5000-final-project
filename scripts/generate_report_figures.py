@@ -225,4 +225,84 @@ ax.legend(frameon=False, loc="upper center")
 
 save_figure(fig, "predictive_performance.png")
 
+# Figure 4: Network coverage
+
+network_labels = [
+    "Direct citation network",
+    "Bibliographic coupling"
+]
+
+coverage = np.array([5333, 14597]) / 20000
+
+fig, ax = plt.subplots(figsize=(8, 4.5))
+
+bars = ax.barh(
+    network_labels,
+    coverage,
+    color=[BLUE, TEAL],
+    height=0.5
+)
+
+ax.bar_label(
+    bars,
+    labels=[f"{v:.1%}" for v in coverage],
+    padding=8,
+    fontsize=12,
+    fontweight="bold"
+)
+
+ax.set_xlim(0, 1)
+ax.xaxis.set_major_formatter(PercentFormatter(1))
+ax.invert_yaxis()
+
+ax.set_title("Shared References Reveal More Research Connections")
+ax.set_xlabel("Share of sampled publications with network links")
+
+save_figure(fig, "network_coverage.png")
+
+# Figure 5: Semantic and network community agreement
+
+metrics = ["ARI", "NMI", "AMI"]
+
+lsa_network = [0.227, 0.418, 0.409]
+sbert_network = [0.249, 0.448, 0.439]
+lsa_sbert = [0.458, 0.614, 0.611]
+
+x = np.arange(len(metrics))
+width = 0.24
+
+fig, ax = plt.subplots(figsize=(9, 5))
+
+comparisons = [
+    ("LSA vs. Louvain", lsa_network, BLUE, -width),
+    ("SBERT vs. Louvain", sbert_network, TEAL, 0),
+    ("LSA vs. SBERT", lsa_sbert, NAVY, width)
+]
+
+for label, values, color, offset in comparisons:
+    bars = ax.bar(
+        x + offset,
+        values,
+        width,
+        color=color,
+        label=label
+    )
+
+    ax.bar_label(
+        bars,
+        fmt="%.3f",
+        padding=4,
+        fontsize=9
+    )
+
+ax.set_xticks(x)
+ax.set_xticklabels(metrics)
+ax.set_ylim(0, 1)
+
+ax.set_title("Semantic and Citation Structures Are Complementary")
+ax.set_ylabel("Clustering agreement score")
+ax.legend(frameon=False, loc="upper center")
+
+save_figure(fig, "semantic_network_agreement.png")
+
 print("\nReport figures generated successfully.")

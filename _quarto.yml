@@ -33,7 +33,9 @@ website:
           - text: Unsupervised Learning
             href: technical-details/unsupervised-learning/main.ipynb 
           - text: Supervised Learning
-            href: technical-details/supervised-learning/main.ipynb 
+            href: technical-details/supervised-learning/main.ipynb
+          - text: Citation Network
+            href: technical-details/citation-network.ipynb
           - text: Progress Log
             href: technical-details/progress-log.qmd
           - text: LLM usage Log

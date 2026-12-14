@@ -1,4 +1,3 @@
-cat > technical-details/progress-log.qmd <<'EOF'
 ---
 title: "Progress Log"
 subtitle: "Project Development and Individual Contributions"
@@ -183,8 +182,10 @@ remaining tasks.
 - Exploratory analysis of publication coverage and citations
 - Comparative dimensionality reduction
 - Comparative clustering analysis
-- Baseline supervised learning models
-- Citation network construction and validation
+- Baseline supervised learning for citation prediction and AI topic classification
+- Citation network construction, centrality, and community analysis
+- Comparison of text-based clusters with citation network communities
+- Citation network documentation and report visualizations
 
 ### Week 2: December 7–13, 2026
 
@@ -206,14 +207,30 @@ remaining tasks.
 - Evaluated binary classifiers for high citation impact.
 - Compared multiclass classifiers for AI research topics.
 
-#### December 13 — Citation Network Analysis
+#### December 13 — Citation Network Analysis (RQ5)
 
-- Constructed the direct citation network.
-- Conducted initial network validation.
+- Built and validated the direct citation network and ranked papers
+  using incoming citation counts and PageRank.
+- Built a bibliographic coupling network from shared references,
+  detected Louvain communities, and ranked their connections to
+  other communities.
 
-<!-- Bader: please verify these entries and add any
-additional experiments, technical challenges, meetings,
-and contributions not reflected in the Git history. -->
+#### December 13 — Comparison with Semantic Clusters (RQ4)
+
+- Detected a mismatch between the initial network sample and the
+  LSA and SBERT assignment files by checking OpenAlex work IDs.
+- Rebuilt the citation networks using the publication and citation
+  files that matched the semantic analysis.
+- Compared Louvain, LSA, and SBERT on the same 11,795 papers using
+  ARI, NMI, and AMI, and created a heatmap to show how individual
+  Louvain communities aligned with SBERT clusters.
+
+#### December 13 — Report and Website Integration
+
+- Added the citation network notebook to the Quarto navigation
+  and pushed the completed analysis to `supervised-integration`.
+- Added the RQ4 and RQ5 findings to the report and checked the
+  report layout in Quarto Preview.
 
 ## Remaining Tasks
 
@@ -234,5 +251,3 @@ records of project development.
 Both team members will retain appropriate attribution
 if the project is subsequently included in individual
 academic or professional portfolios.
-
-EOF

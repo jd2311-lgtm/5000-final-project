@@ -75,7 +75,7 @@ hiking, skiing, and exploring different cultures.
 
 ::: {.team-photo}
 
-<!-- Add teammate's portrait here -->
+![](assets/team/bader.jpg){fig-alt="Bader Alhodithi"}
 
 :::
 
@@ -86,13 +86,30 @@ hiking, skiing, and exploring different cultures.
 **M.S. in Data Science & Analytics**  
 Georgetown University
 
-<!-- Add teammate's academic background,
-professional experience, research interests,
-and personal interests. -->
+Bader Alhodithi is a graduate student in the Data Science and
+Analytics program at Georgetown University. He earned a B.S.
+in Data Science and Linguistics from Boston University.
+
+As a researcher at Boston University, Bader worked on
+fairness in large language models. His work examined how changes
+in dialect and other details in a prompt could affect model responses.
+
+His current interests include natural language processing, allignment, and mathematical/algorithmic fairness in AI. He is particularly interested in how
+linguistic variation affects the behavior and evaluation of language
+models.
+
+Outside of academics, Bader enjoys tennis, traveling, and camping
 
 ### Project Contributions
 
-<!-- Add verified project contributions. -->
+- Data collection, validation, and exploratory analysis
+- Citation impact prediction and research topic classification
+- Citation network construction, PageRank, and centrality analysis
+- Bibliographic coupling and Louvain community detection
+- Comparison of text-based clusters with citation network communities
+- Research documentation and website development
+
+[GitHub](https://github.com/Bader-alh)
 
 :::
 

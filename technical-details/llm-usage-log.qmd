@@ -1,4 +1,3 @@
-cat > technical-details/llm-usage-log.qmd <<'EOF'
 ---
 title: "LLM Usage and Transparency Log"
 toc: true
@@ -208,18 +207,44 @@ course requirements.
 
 ## Bader Alhodithi
 
-<!-- Bader: add your own LLM usage disclosure here.
+### 1. Brainstorming and Method Selection
 
-Please include:
-- Tools and model versions used
-- Dates or project stages
-- Representative prompts
-- Code or text generation, if applicable
-- Verification and revision procedures
+I used OpenAI ChatGPT 6.2 [@chatgpt2026] to brainstorm analysis ideas
+and think through which methods fit the research questions. For the
+citation network analysis, I used it to discuss PageRank, bibliographic
+coupling, and Louvain community detection. I also used it to plan how
+to compare the network communities with the LSA and SBERT clusters
+using the same set of papers.
 
-Do not assume that both team members used LLM tools
-in the same way.
--->
+### 2. Code Development and Debugging
+
+I used ChatGPT to troubleshoot my code, explain errors, and suggest
+fixes. It also provided some code snippets that I reviewed and ran in the
+notebooks. One example was debugging the low overlap between the
+network and semantic datasets. ChatGPT suggested checking the
+OpenAlex work IDs in each file. I ran those checks, identified the
+sample mismatch, and reran the network analysis using the matching
+publication and citation files.
+
+### 3. Writing and Revision
+
+I used ChatGPT to check grammar and spelling and suggest clearer
+wording in notebook explanations and report sections. It also helped
+draft interpretations based on the draft results I wrote from the code outputs. I verified/checked the
+reported counts, rankings, and agreement scores against my draft
+outputs and revised the write-up after rerunning the analysis.
+
+### 4. Representative LLM Use Cases
+
+These entries paraphrase representative requests from my project work.
+
+| Stage | Request Summary | LLM Assistance | Verification Approach |
+|:------|:----------------|:---------------|:----------------------|
+| Planning | Identify ways to study connections between AI papers | Suggested research directions and helped organize the citation network analysis | Checked that the questions could be answered with the available OpenAlex data |
+| Method selection | Decide how to rank papers and identify research communities | Explained PageRank, bibliographic coupling, and Louvain community detection | Checked that each method addressed the intended research question |
+| Code development | Compare text-based clusters with citation network communities | Suggested code for matching papers by OpenAlex work ID and comparing cluster assignments | Verified that all three comparisons used the same 11,795 papers |
+| Debugging | Find out why so few paper IDs matched across files | Suggested checking ID overlap and rerunning the network analysis on the matching sample | Checked ID counts before and after switching datasets |
+| Writing and revision | Check grammar and spelling and clarify the interpretation of results | Suggested wording changes and helped draft explanations | Checked my draft result counts, rankings, and agreement scores against the AI output
 
 ## Citation of LLM Assistance
 
@@ -230,4 +255,4 @@ acknowledged in the corresponding technical notebooks
 and website pages, in accordance with the course
 citation requirements.
 
-EOF
+
